@@ -1,0 +1,19 @@
+# 编辑器本地历史与备份
+.history/
+.ps_history/
+*.bak
+*.bak_*
+*.prev_*
+
+# 系统与依赖
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 注意：不要忽略 .kiro/ 目录，比赛要求其必须随仓库提交
+
+# 本地实验 demo，不纳入仓库
+apps/cultivation-demo/
+
+# AI 资产生成任务的运行时数据（任务记录、上传的掩膜、中间结果）
+assets-src/jobs/

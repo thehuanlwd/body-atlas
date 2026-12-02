@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" data-organ-id="pangguang" data-gender="both">
+<g class="organ" id="organ-pangguang" data-id="pangguang" filter="url(#organ-shadow)">
+  <path d="M 38 16 C 42 28, 48 38, 54 46 L 46 52 C 38 42, 32 30, 29 18 Z" fill="#447CA5" stroke="#2C2825" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 122 16 C 118 28, 112 38, 106 46 L 114 52 C 122 42, 128 30, 131 18 Z" fill="#447CA5" stroke="#2C2825" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 80 34 C 114 34, 136 52, 134 78 C 132 102, 110 118, 90 124 L 88 138 C 84 141, 76 141, 72 138 L 70 124 C 50 118, 28 102, 26 78 C 24 52, 46 34, 80 34 Z" fill="#5594C0" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 54 48 C 70 42, 92 42, 108 50 C 96 56, 76 58, 58 58 C 50 58, 48 52, 54 48 Z" fill="#93C8EB" stroke="none" opacity="0.55" />
+  <path d="M 34 90 C 44 108, 62 118, 80 120 C 98 118, 116 108, 126 90 C 114 102, 98 108, 80 110 C 62 108, 46 102, 34 90 Z" fill="#33678E" stroke="none" opacity="0.42" />
+                  </g>
+</svg>

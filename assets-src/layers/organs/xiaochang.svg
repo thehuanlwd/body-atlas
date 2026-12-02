@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" data-organ-id="xiaochang" data-gender="both">
+<g class="organ" id="organ-xiaochang" data-id="xiaochang" filter="url(#organ-shadow)">
+  <path d="M 42 36 C 72 24, 152 24, 180 38 C 194 56, 196 124, 180 156 C 156 174, 68 176, 42 156 C 24 126, 26 58, 42 36 Z" fill="#9A681D" stroke="none" />
+  <path class="organ-shape" d="M 34 52 C 34 30, 68 24, 88 38 C 102 48, 92 68, 72 70 C 48 72, 34 68, 34 52 Z" fill="#E2AE52" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 92 42 C 108 26, 146 24, 168 38 C 188 50, 190 74, 168 82 C 144 90, 126 66, 106 68 C 90 70, 82 54, 92 42 Z" fill="#E5B45B" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 28 96 C 26 72, 56 64, 82 76 C 104 86, 108 112, 86 122 C 62 132, 30 120, 28 96 Z" fill="#DDA649" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 102 84 C 118 68, 152 70, 174 84 C 194 96, 194 126, 172 134 C 146 142, 128 118, 108 122 C 92 124, 90 96, 102 84 Z" fill="#E4B258" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 34 142 C 30 120, 60 114, 88 126 C 112 136, 112 162, 88 170 C 62 178, 36 164, 34 142 Z" fill="#E5B45B" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 104 134 C 122 120, 156 124, 178 138 C 192 148, 186 172, 162 176 C 136 180, 114 166, 100 156 C 92 148, 94 140, 104 134 Z" fill="#DCA447" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 66 96 C 68 80, 96 76, 118 88 C 138 98, 154 90, 156 106 C 158 122, 134 128, 112 118 C 90 108, 64 114, 66 96 Z" fill="#E8B962" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 74 150 C 82 136, 110 134, 132 144 C 150 152, 152 172, 132 178 C 110 184, 70 170, 74 150 Z" fill="#E6B65D" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 46 42 C 58 34, 74 36, 84 44 M 110 38 C 130 32, 152 34, 168 46 M 40 84 C 54 76, 72 78, 86 86 M 80 92 C 96 86, 116 92, 136 98 M 122 82 C 142 78, 164 82, 176 94 M 46 132 C 62 124, 80 128, 94 136 M 88 148 C 104 142, 122 146, 136 154 M 134 134 C 152 132, 166 138, 176 148" fill="none" stroke="#FAE0A4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" />
+  <path d="M 52 54 C 64 58, 76 56, 84 52 M 132 54 C 146 60, 160 60, 170 56 M 52 104 C 66 110, 80 108, 90 104 M 134 108 C 148 114, 162 114, 174 110 M 56 152 C 70 156, 84 154, 94 150" fill="none" stroke="#8F5E18" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" />
+                  </g>
+</svg>

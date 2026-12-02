@@ -1,0 +1,161 @@
+{
+  "version": "morph_anchors_v2",
+  "axes": ["height", "weight", "shoulder", "hip", "legRatio", "muscleTone"],
+  "fleshWeightPosFactor": 0.80,
+  "tpsLambda": 12.0,
+  "muscleToneSmoothing": {
+    "iterations": 12,
+    "lambda": 0.45,
+    "mu": -0.47,
+    "negBlend": 0.92,
+    "posSharpen": 0.42
+  },
+  "organWeightRules": {
+    "xin":       { "weight_pos": { "dx": 0,    "dy": -1.0, "sx": 1.00, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": 0,    "sx": 1.00, "sy": 1.00 } },
+    "fei":       { "weight_pos": { "dx": 0,    "dy": -2.5, "sx": 1.00, "sy": 0.99 }, "weight_neg": { "dx": 0,    "dy": 0.5,  "sx": 1.00, "sy": 1.00 } },
+    "shen":      { "weight_pos": { "dx": 0,    "dy": 0.5,  "sx": 1.01, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": 0,    "sx": 0.99, "sy": 1.00 } },
+    "pangguang": { "weight_pos": { "dx": 0,    "dy": 2.5,  "sx": 1.00, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": -0.5, "sx": 1.00, "sy": 1.00 } },
+    "zigong":    { "weight_pos": { "dx": 0,    "dy": 2.0,  "sx": 1.00, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": -0.5, "sx": 1.00, "sy": 1.00 } },
+    "yindao":    { "weight_pos": { "dx": 0,    "dy": 2.0,  "sx": 1.00, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": -0.5, "sx": 1.00, "sy": 1.00 } },
+    "yinnang":   { "weight_pos": { "dx": 0,    "dy": 2.5,  "sx": 1.00, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": 0,    "sx": 1.00, "sy": 1.00 } },
+    "yinjing":   { "weight_pos": { "dx": 0,    "dy": 2.5,  "sx": 1.00, "sy": 1.00 }, "weight_neg": { "dx": 0,    "dy": 0,    "sx": 1.00, "sy": 1.00 } },
+    "gan":       { "weight_pos": { "dx": -3.5, "dy": -1.5, "sx": 1.05, "sy": 1.04 }, "weight_neg": { "dx": 2.5,  "dy": 0.5,  "sx": 0.94, "sy": 0.95 } },
+    "dan":       { "weight_pos": { "dx": -3.5, "dy": -1.0, "sx": 1.02, "sy": 1.02 }, "weight_neg": { "dx": 2.5,  "dy": 0.5,  "sx": 0.96, "sy": 0.96 } },
+    "wei":       { "weight_pos": { "dx": 2.5,  "dy": 1.5,  "sx": 1.05, "sy": 1.04 }, "weight_neg": { "dx": -1.5, "dy": -0.5, "sx": 0.94, "sy": 0.95 } },
+    "pi":        { "weight_pos": { "dx": 4.0,  "dy": -0.5, "sx": 1.02, "sy": 1.02 }, "weight_neg": { "dx": -3.5, "dy": 0.5,  "sx": 0.95, "sy": 0.96 } },
+    "dachang":   { "weight_pos": { "dx": 0,    "dy": 5.5,  "sx": 1.12, "sy": 1.04 }, "weight_neg": { "dx": 0,    "dy": -3.0, "sx": 0.90, "sy": 0.97 } },
+    "xiaochang": { "weight_pos": { "dx": 0,    "dy": 6.0,  "sx": 1.10, "sy": 1.05 }, "weight_neg": { "dx": 0,    "dy": -3.0, "sx": 0.91, "sy": 0.97 } }
+  },
+  "genders": {
+    "male": {
+      "cx": 280.0,
+      "floorY": 898.0,
+      "headCenter": [280.0, 69.0],
+      "headYMax": 122.0,
+      "handMaskAbsX": 148.0,
+      "footMinY": 805.0,
+      "organScaleRules": {
+        "height_pos": 1.05,
+        "height_neg": 0.94,
+        "weight_pos": 1.0,
+        "weight_neg": 1.0,
+        "shoulder_pos": 1.03,
+        "shoulder_neg": 0.97,
+        "hip_pos": 1.02,
+        "hip_neg": 0.98,
+        "legRatio_pos": 0.97,
+        "legRatio_neg": 1.03,
+        "muscleTone_pos": 1.0,
+        "muscleTone_neg": 1.0
+      },
+      "landmarks": [
+        { "id": "crown", "pt": [280, 22], "center": true, "d": { "height_pos": [0, -16], "height_neg": [0, 74] } },
+        { "id": "temple", "pt": [250, 52], "center": false, "d": { "height_pos": [1.5, -15], "height_neg": [-0.5, 74], "weight_pos": [-1.5, 0], "weight_neg": [1, 0] } },
+        { "id": "cheek", "pt": [248, 86], "center": false, "d": { "height_pos": [1.5, -13], "height_neg": [-0.5, 74], "weight_pos": [-4.5, 1], "weight_neg": [3, 0] } },
+        { "id": "chin", "pt": [280, 114], "center": true, "d": { "height_pos": [0, -12], "height_neg": [0, 74], "weight_pos": [0, 2], "weight_neg": [0, -1] } },
+
+        { "id": "neck_side", "pt": [254, 126], "center": false, "d": { "height_pos": [0, -12], "height_neg": [0, 70], "weight_pos": [-4, 0], "weight_neg": [2.5, 0], "shoulder_pos": [-2, 0], "shoulder_neg": [1.5, 0], "muscleTone_pos": [-3, -1], "muscleTone_neg": [2.5, 1] } },
+        { "id": "clavicle_mid", "pt": [280, 152], "center": true, "d": { "height_pos": [0, -11], "height_neg": [0, 64], "legRatio_pos": [0, -4], "legRatio_neg": [0, 4] } },
+        { "id": "shoulder_peak", "pt": [182, 154], "center": false, "d": { "height_pos": [0, -11], "height_neg": [0, 64], "weight_pos": [-6, 0], "weight_neg": [4, 0], "shoulder_pos": [-18, -1], "shoulder_neg": [14, 1], "legRatio_pos": [0, -4], "legRatio_neg": [0, 4], "muscleTone_pos": [-6, -2.5], "muscleTone_neg": [5, 2.5] } },
+        { "id": "deltoid_outer", "pt": [154, 200], "center": false, "d": { "height_pos": [0, -10], "height_neg": [0, 60], "weight_pos": [-10, 0], "weight_neg": [6, 0], "shoulder_pos": [-19, 0], "shoulder_neg": [14, 0], "legRatio_pos": [0, -5], "legRatio_neg": [0, 5], "muscleTone_pos": [-7, 0], "muscleTone_neg": [6, 0] } },
+
+        { "id": "chest_center", "pt": [280, 224], "center": true, "d": { "height_pos": [0, -10], "height_neg": [0, 56], "legRatio_pos": [0, -9], "legRatio_neg": [0, 9] } },
+        { "id": "armpit", "pt": [200, 250], "center": false, "d": { "height_pos": [0, -10], "height_neg": [0, 54], "weight_pos": [-11, 2], "weight_neg": [7, 0], "shoulder_pos": [-13, 0], "shoulder_neg": [10, 0], "legRatio_pos": [0, -10], "legRatio_neg": [0, 10], "muscleTone_pos": [-5.5, 0], "muscleTone_neg": [4.5, 0] } },
+
+        { "id": "waist_center", "pt": [280, 315], "center": true, "d": { "height_pos": [0, -9], "height_neg": [0, 46], "legRatio_pos": [0, -21], "legRatio_neg": [0, 20] } },
+        { "id": "waist_outer", "pt": [215, 315], "center": false, "d": { "height_pos": [0, -9], "height_neg": [0, 46], "weight_pos": [-22, 0], "weight_neg": [12, 0], "shoulder_pos": [-3, 0], "shoulder_neg": [2, 0], "hip_pos": [-4, 0], "hip_neg": [3, 0], "legRatio_pos": [0, -21], "legRatio_neg": [0, 20], "muscleTone_pos": [-1.5, 0], "muscleTone_neg": [1, 0] } },
+
+        { "id": "pelvis_center", "pt": [280, 390], "center": true, "d": { "height_pos": [0, -9], "height_neg": [0, 38], "legRatio_pos": [0, -28], "legRatio_neg": [0, 26] } },
+        { "id": "hip_outer", "pt": [194, 415], "center": false, "d": { "height_pos": [0, -9], "height_neg": [0, 35], "weight_pos": [-18, 2], "weight_neg": [10, 0], "hip_pos": [-16, 0], "hip_neg": [12, 0], "legRatio_pos": [0, -28], "legRatio_neg": [0, 26] } },
+        { "id": "crotch", "pt": [280, 432], "center": true, "d": { "height_pos": [0, -9], "height_neg": [0, 34], "weight_pos": [0, 3], "legRatio_pos": [0, -28], "legRatio_neg": [0, 26] } },
+
+        { "id": "elbow_outer", "pt": [128, 300], "center": false, "d": { "height_pos": [0, -8], "height_neg": [0, 50], "weight_pos": [-12, 0], "weight_neg": [5, 0], "shoulder_pos": [-17, 0], "shoulder_neg": [13, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 9], "muscleTone_pos": [-5.5, 0], "muscleTone_neg": [4.5, 0] } },
+        { "id": "elbow_inner", "pt": [172, 305], "center": false, "d": { "height_pos": [0, -8], "height_neg": [0, 50], "weight_pos": [-6, 0], "weight_neg": [1, 0], "shoulder_pos": [-17, 0], "shoulder_neg": [13, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 9], "muscleTone_pos": [1.5, 0], "muscleTone_neg": [-1.5, 0] } },
+        { "id": "wrist_outer", "pt": [78, 405], "center": false, "d": { "height_pos": [0, -4], "height_neg": [0, 38], "weight_pos": [-11, 0], "weight_neg": [3, 0], "shoulder_pos": [-17, 0], "shoulder_neg": [13, 0], "hip_pos": [-6, 0], "hip_neg": [4, 0], "legRatio_pos": [0, -12], "legRatio_neg": [0, 12], "muscleTone_pos": [-2, 0], "muscleTone_neg": [1.5, 0] } },
+        { "id": "wrist_inner", "pt": [108, 415], "center": false, "d": { "height_pos": [0, -4], "height_neg": [0, 38], "weight_pos": [-9, 0], "weight_neg": [2, 0], "shoulder_pos": [-17, 0], "shoulder_neg": [13, 0], "hip_pos": [-6, 0], "hip_neg": [4, 0], "legRatio_pos": [0, -12], "legRatio_neg": [0, 12], "muscleTone_pos": [-1, 0], "muscleTone_neg": [1, 0] } },
+        { "id": "hand_tip", "pt": [54, 490], "center": false, "d": { "height_pos": [0, -4], "height_neg": [0, 38], "weight_pos": [-10, 0], "weight_neg": [2.5, 0], "shoulder_pos": [-17, 0], "shoulder_neg": [13, 0], "hip_pos": [-6, 0], "hip_neg": [4, 0], "legRatio_pos": [0, -12], "legRatio_neg": [0, 12], "muscleTone_pos": [-1.5, 0], "muscleTone_neg": [1.2, 0] } },
+
+        { "id": "thigh_outer", "pt": [194, 515], "center": false, "d": { "height_pos": [0, -7], "height_neg": [0, 27], "weight_pos": [-15, 0], "weight_neg": [9, 0], "hip_pos": [-12, 0], "hip_neg": [9, 0], "legRatio_pos": [0, -23], "legRatio_neg": [0, 21], "muscleTone_pos": [-6, 0], "muscleTone_neg": [5, 0] } },
+        { "id": "thigh_inner", "pt": [262, 515], "center": false, "d": { "height_pos": [0, -7], "height_neg": [0, 27], "weight_pos": [5, 0], "weight_neg": [-5, 0], "hip_pos": [-3, 0], "hip_neg": [2, 0], "legRatio_pos": [0, -23], "legRatio_neg": [0, 21], "muscleTone_pos": [2, 0], "muscleTone_neg": [-2, 0] } },
+
+        { "id": "knee_outer", "pt": [205, 602], "center": false, "d": { "height_pos": [0, -5], "height_neg": [0, 18], "weight_pos": [-5, 0], "weight_neg": [3.5, 0], "hip_pos": [-3, 0], "hip_neg": [2, 0], "legRatio_pos": [0, -16], "legRatio_neg": [0, 15] } },
+        { "id": "knee_inner", "pt": [254, 602], "center": false, "d": { "height_pos": [0, -5], "height_neg": [0, 18], "weight_pos": [3, 0], "weight_neg": [-2.5, 0], "legRatio_pos": [0, -16], "legRatio_neg": [0, 15] } },
+
+        { "id": "calf_outer", "pt": [192, 690], "center": false, "d": { "height_pos": [0, -3], "height_neg": [0, 11], "weight_pos": [-9, 0], "weight_neg": [6, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 8], "muscleTone_pos": [-5, 0], "muscleTone_neg": [4.5, 0] } },
+        { "id": "calf_inner", "pt": [252, 690], "center": false, "d": { "height_pos": [0, -3], "height_neg": [0, 11], "weight_pos": [5, 0], "weight_neg": [-4, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 8], "muscleTone_pos": [2.5, 0], "muscleTone_neg": [-2.5, 0] } },
+
+        { "id": "ankle_outer", "pt": [208, 798], "center": false, "d": { "height_pos": [0, -1], "height_neg": [0, 3], "weight_pos": [-2, 0], "weight_neg": [1.5, 0], "legRatio_pos": [0, -2], "legRatio_neg": [0, 2] } },
+        { "id": "ankle_inner", "pt": [244, 798], "center": false, "d": { "height_pos": [0, -1], "height_neg": [0, 3], "weight_pos": [1.5, 0], "weight_neg": [-1, 0], "legRatio_pos": [0, -2], "legRatio_neg": [0, 2] } },
+
+        { "id": "foot_outer", "pt": [202, 888], "center": false, "d": {} },
+        { "id": "foot_inner", "pt": [238, 888], "center": false, "d": {} },
+        { "id": "floor_center", "pt": [280, 898], "center": true, "d": {} }
+      ]
+    },
+    "female": {
+      "cx": 280.6,
+      "floorY": 898.0,
+      "headCenter": [280.6, 72.0],
+      "headYMax": 124.0,
+      "handMaskAbsX": 132.0,
+      "footMinY": 800.0,
+      "organScaleRules": {
+        "height_pos": 1.05,
+        "height_neg": 0.94,
+        "weight_pos": 1.0,
+        "weight_neg": 1.0,
+        "shoulder_pos": 1.03,
+        "shoulder_neg": 0.97,
+        "hip_pos": 1.03,
+        "hip_neg": 0.97,
+        "legRatio_pos": 0.97,
+        "legRatio_neg": 1.03,
+        "muscleTone_pos": 1.0,
+        "muscleTone_neg": 1.0
+      },
+      "landmarks": [
+        { "id": "crown", "pt": [280.6, 22], "center": true, "d": { "height_pos": [0, -16], "height_neg": [0, 74] } },
+        { "id": "temple", "pt": [248, 52], "center": false, "d": { "height_pos": [1.5, -15], "height_neg": [-0.5, 74], "weight_pos": [-1.5, 0], "weight_neg": [1, 0] } },
+        { "id": "cheek", "pt": [247, 88], "center": false, "d": { "height_pos": [1.5, -13], "height_neg": [-0.5, 74], "weight_pos": [-4.5, 1], "weight_neg": [2.8, 0] } },
+        { "id": "chin", "pt": [280.6, 118], "center": true, "d": { "height_pos": [0, -12], "height_neg": [0, 74], "weight_pos": [0, 2], "weight_neg": [0, -1] } },
+
+        { "id": "neck_side", "pt": [256, 130], "center": false, "d": { "height_pos": [0, -12], "height_neg": [0, 70], "weight_pos": [-3.5, 0], "weight_neg": [2, 0], "shoulder_pos": [-1.5, 0], "shoulder_neg": [1, 0], "muscleTone_pos": [-2, -0.5], "muscleTone_neg": [2, 0.5] } },
+        { "id": "clavicle_mid", "pt": [280.6, 156], "center": true, "d": { "height_pos": [0, -11], "height_neg": [0, 64], "legRatio_pos": [0, -4], "legRatio_neg": [0, 4] } },
+        { "id": "shoulder_peak", "pt": [196, 160], "center": false, "d": { "height_pos": [0, -11], "height_neg": [0, 64], "weight_pos": [-5.5, 0], "weight_neg": [3.5, 0], "shoulder_pos": [-15, -1], "shoulder_neg": [12, 1], "legRatio_pos": [0, -4], "legRatio_neg": [0, 4], "muscleTone_pos": [-4.5, -1.5], "muscleTone_neg": [4, 2] } },
+        { "id": "deltoid_outer", "pt": [174, 200], "center": false, "d": { "height_pos": [0, -10], "height_neg": [0, 60], "weight_pos": [-9, 0], "weight_neg": [5, 0], "shoulder_pos": [-15, 0], "shoulder_neg": [12, 0], "legRatio_pos": [0, -5], "legRatio_neg": [0, 5], "muscleTone_pos": [-5, 0], "muscleTone_neg": [4.5, 0] } },
+
+        { "id": "chest_center", "pt": [280.6, 224], "center": true, "d": { "height_pos": [0, -10], "height_neg": [0, 56], "legRatio_pos": [0, -9], "legRatio_neg": [0, 9] } },
+        { "id": "armpit", "pt": [216, 252], "center": false, "d": { "height_pos": [0, -10], "height_neg": [0, 54], "weight_pos": [-11, 2], "weight_neg": [6, 0], "shoulder_pos": [-11, 0], "shoulder_neg": [8, 0], "legRatio_pos": [0, -10], "legRatio_neg": [0, 10], "muscleTone_pos": [-4, 0], "muscleTone_neg": [3.5, 0] } },
+
+        { "id": "waist_center", "pt": [280.6, 305], "center": true, "d": { "height_pos": [0, -9], "height_neg": [0, 46], "legRatio_pos": [0, -21], "legRatio_neg": [0, 20] } },
+        { "id": "waist_outer", "pt": [232, 305], "center": false, "d": { "height_pos": [0, -9], "height_neg": [0, 46], "weight_pos": [-19, 0], "weight_neg": [9, 0], "shoulder_pos": [-2, 0], "shoulder_neg": [1.5, 0], "hip_pos": [-4, 0], "hip_neg": [3, 0], "legRatio_pos": [0, -21], "legRatio_neg": [0, 20], "muscleTone_pos": [-1, 0], "muscleTone_neg": [1, 0] } },
+
+        { "id": "pelvis_center", "pt": [280.6, 378], "center": true, "d": { "height_pos": [0, -9], "height_neg": [0, 38], "legRatio_pos": [0, -28], "legRatio_neg": [0, 26] } },
+        { "id": "hip_outer", "pt": [196, 405], "center": false, "d": { "height_pos": [0, -9], "height_neg": [0, 35], "weight_pos": [-20, 2], "weight_neg": [11, 0], "hip_pos": [-18, 0], "hip_neg": [13, 0], "legRatio_pos": [0, -28], "legRatio_neg": [0, 26] } },
+        { "id": "crotch", "pt": [280.6, 416], "center": true, "d": { "height_pos": [0, -9], "height_neg": [0, 34], "weight_pos": [0, 3], "legRatio_pos": [0, -28], "legRatio_neg": [0, 26] } },
+
+        { "id": "elbow_outer", "pt": [140, 298], "center": false, "d": { "height_pos": [0, -8], "height_neg": [0, 50], "weight_pos": [-11, 0], "weight_neg": [4.5, 0], "shoulder_pos": [-14, 0], "shoulder_neg": [11, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 9], "muscleTone_pos": [-4, 0], "muscleTone_neg": [3.5, 0] } },
+        { "id": "elbow_inner", "pt": [184, 302], "center": false, "d": { "height_pos": [0, -8], "height_neg": [0, 50], "weight_pos": [-6, 0], "weight_neg": [1, 0], "shoulder_pos": [-14, 0], "shoulder_neg": [11, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 9], "muscleTone_pos": [1, 0], "muscleTone_neg": [-1, 0] } },
+        { "id": "wrist_outer", "pt": [100, 392], "center": false, "d": { "height_pos": [0, -4], "height_neg": [0, 38], "weight_pos": [-11, 0], "weight_neg": [3, 0], "shoulder_pos": [-14, 0], "shoulder_neg": [11, 0], "hip_pos": [-7, 0], "hip_neg": [4, 0], "legRatio_pos": [0, -12], "legRatio_neg": [0, 12], "muscleTone_pos": [-1.5, 0], "muscleTone_neg": [1, 0] } },
+        { "id": "wrist_inner", "pt": [128, 400], "center": false, "d": { "height_pos": [0, -4], "height_neg": [0, 38], "weight_pos": [-9, 0], "weight_neg": [2, 0], "shoulder_pos": [-14, 0], "shoulder_neg": [11, 0], "hip_pos": [-7, 0], "hip_neg": [4, 0], "legRatio_pos": [0, -12], "legRatio_neg": [0, 12], "muscleTone_pos": [-0.8, 0], "muscleTone_neg": [0.8, 0] } },
+        { "id": "hand_tip", "pt": [78, 474], "center": false, "d": { "height_pos": [0, -4], "height_neg": [0, 38], "weight_pos": [-10, 0], "weight_neg": [2.5, 0], "shoulder_pos": [-14, 0], "shoulder_neg": [11, 0], "hip_pos": [-7, 0], "hip_neg": [4, 0], "legRatio_pos": [0, -12], "legRatio_neg": [0, 12], "muscleTone_pos": [-1.2, 0], "muscleTone_neg": [1, 0] } },
+
+        { "id": "thigh_outer", "pt": [204, 505], "center": false, "d": { "height_pos": [0, -7], "height_neg": [0, 27], "weight_pos": [-16, 0], "weight_neg": [9.5, 0], "hip_pos": [-14, 0], "hip_neg": [10, 0], "legRatio_pos": [0, -23], "legRatio_neg": [0, 21], "muscleTone_pos": [-5, 0], "muscleTone_neg": [4.5, 0] } },
+        { "id": "thigh_inner", "pt": [268, 505], "center": false, "d": { "height_pos": [0, -7], "height_neg": [0, 27], "weight_pos": [4.5, 0], "weight_neg": [-4.5, 0], "hip_pos": [-3, 0], "hip_neg": [2, 0], "legRatio_pos": [0, -23], "legRatio_neg": [0, 21], "muscleTone_pos": [1.5, 0], "muscleTone_neg": [-1.5, 0] } },
+
+        { "id": "knee_outer", "pt": [216, 596], "center": false, "d": { "height_pos": [0, -5], "height_neg": [0, 18], "weight_pos": [-5.5, 0], "weight_neg": [3.5, 0], "hip_pos": [-3, 0], "hip_neg": [2, 0], "legRatio_pos": [0, -16], "legRatio_neg": [0, 15] } },
+        { "id": "knee_inner", "pt": [260, 596], "center": false, "d": { "height_pos": [0, -5], "height_neg": [0, 18], "weight_pos": [3, 0], "weight_neg": [-2.5, 0], "legRatio_pos": [0, -16], "legRatio_neg": [0, 15] } },
+
+        { "id": "calf_outer", "pt": [205, 685], "center": false, "d": { "height_pos": [0, -3], "height_neg": [0, 11], "weight_pos": [-8.5, 0], "weight_neg": [5.5, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 8], "muscleTone_pos": [-4, 0], "muscleTone_neg": [3.5, 0] } },
+        { "id": "calf_inner", "pt": [258, 685], "center": false, "d": { "height_pos": [0, -3], "height_neg": [0, 11], "weight_pos": [4.5, 0], "weight_neg": [-3.5, 0], "legRatio_pos": [0, -9], "legRatio_neg": [0, 8], "muscleTone_pos": [2, 0], "muscleTone_neg": [-2, 0] } },
+
+        { "id": "ankle_outer", "pt": [224, 794], "center": false, "d": { "height_pos": [0, -1], "height_neg": [0, 3], "weight_pos": [-2, 0], "weight_neg": [1.5, 0], "legRatio_pos": [0, -2], "legRatio_neg": [0, 2] } },
+        { "id": "ankle_inner", "pt": [256, 794], "center": false, "d": { "height_pos": [0, -1], "height_neg": [0, 3], "weight_pos": [1.5, 0], "weight_neg": [-1, 0], "legRatio_pos": [0, -2], "legRatio_neg": [0, 2] } },
+
+        { "id": "foot_outer", "pt": [222, 888], "center": false, "d": {} },
+        { "id": "foot_inner", "pt": [254, 888], "center": false, "d": {} },
+        { "id": "floor_center", "pt": [280.6, 898], "center": true, "d": {} }
+      ]
+    }
+  }
+}

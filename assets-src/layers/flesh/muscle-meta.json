@@ -1,0 +1,120 @@
+{
+  "srcCx": 338.245,
+  "muscles": {
+    "neck": [
+      "颈部肌群",
+      "#9B7B56",
+      "torso"
+    ],
+    "upperTrapezius": [
+      "斜方肌上束",
+      "#3C7D7A",
+      "torso"
+    ],
+    "anteriorDeltoid": [
+      "三角肌前束",
+      "#B36A8E",
+      "torso"
+    ],
+    "lateralDeltoid": [
+      "三角肌中束",
+      "#9E567B",
+      "torso"
+    ],
+    "upperPectoralis": [
+      "胸大肌上束",
+      "#C96A5B",
+      "torso"
+    ],
+    "midLowerPectoralis": [
+      "胸大肌中下束",
+      "#B85346",
+      "torso"
+    ],
+    "upperAbdominals": [
+      "上腹直肌",
+      "#D49B35",
+      "torso"
+    ],
+    "lowerAbdominals": [
+      "下腹直肌",
+      "#C48628",
+      "torso"
+    ],
+    "obliques": [
+      "腹内外斜肌",
+      "#DFAA3A",
+      "torso"
+    ],
+    "groin": [
+      "腹股沟内收肌",
+      "#5A8F6B",
+      "torso"
+    ],
+    "longHeadBicep": [
+      "肱二头肌长头",
+      "#4E78A0",
+      "arms"
+    ],
+    "shortHeadBicep": [
+      "肱二头肌短头",
+      "#3E668D",
+      "arms"
+    ],
+    "wristFlexors": [
+      "前臂屈肌群",
+      "#6C91B5",
+      "arms"
+    ],
+    "wristExtensors": [
+      "前臂伸肌群",
+      "#587EA3",
+      "arms"
+    ],
+    "outerQuadricep": [
+      "股外侧肌",
+      "#4E825E",
+      "legs"
+    ],
+    "rectusFemoris": [
+      "股直肌",
+      "#3F7350",
+      "legs"
+    ],
+    "innerQuadricep": [
+      "股内侧肌",
+      "#5D916D",
+      "legs"
+    ],
+    "innerThigh": [
+      "缝匠肌/大腿内侧",
+      "#6BA07B",
+      "legs"
+    ],
+    "tibialis": [
+      "胫骨前肌",
+      "#629471",
+      "legs"
+    ],
+    "gastrocnemius": [
+      "腓肠肌",
+      "#467A57",
+      "legs"
+    ],
+    "soleus": [
+      "比目鱼肌",
+      "#558A66",
+      "legs"
+    ],
+    "hands": [
+      "手部肌群（原生分区）",
+      "#7D9EC0",
+      "native"
+    ],
+    "feet": [
+      "足部肌群（原生分区）",
+      "#74A483",
+      "native"
+    ]
+  }
+}

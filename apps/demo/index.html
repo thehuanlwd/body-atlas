@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Body Atlas · Web 游戏接入与 2D 参数化捏人演示</title>
+  <link rel="stylesheet" href="../../packages/body-atlas-core/styles.css" />
+  <link rel="stylesheet" href="./demo.css" />
+</head>
+<body>
+  <header class="demo-header">
+    <div class="demo-brand">
+      <span class="demo-seal">内景</span>
+      <div>
+        <h1>Body Atlas · Web SDK 与 2D 参数化捏人演示</h1>
+        <p>按需加载分层 SVG 资产 · 60fps Blendshape 体型形变 · 六大解剖图层物理联动</p>
+      </div>
+    </div>
+    <div class="demo-header-controls">
+      <div class="seg-group" id="gender-group">
+        <button data-gender="male" class="is-active">男体</button>
+        <button data-gender="female">女体</button>
+      </div>
+      <button id="btn-reset-view" class="btn-outline">重置视角</button>
+    </div>
+  </header>
+
+  <main class="demo-layout">
+    <section class="stage-card">
+      <div class="layer-bar">
+        <div class="layer-checks" id="layer-checks">
+          <label><input type="checkbox" value="skin" checked /> 皮 (17)</label>
+          <label><input type="checkbox" value="flesh" /> 肉 (23)</label>
+          <label><input type="checkbox" value="skeleton" checked /> 骨 (18)</label>
+          <label><input type="checkbox" value="organs" checked /> 脏腑 (12)</label>
+          <label><input type="checkbox" value="orifices" checked /> 七窍 (6)</label>
+          <label><input type="checkbox" value="blood" checked /> 血槽</label>
+        </div>
+        <div class="preset-btns">
+          <button data-preset="game-lite" class="btn-chip">游戏轻量（皮+骨+血）</button>
+          <button data-preset="organs" class="btn-chip">脏腑检视</button>
+          <button data-preset="flesh" class="btn-chip">肌群检视</button>
+          <button data-preset="all" class="btn-chip">全层叠加</button>
+        </div>
+      </div>
+
+      <div class="stage-wrap">
+        <div id="atlas-mount" class="atlas-mount"></div>
+
+        <!-- 左下角血量控制条 -->
+        <div class="blood-dock" id="blood-dock">
+          <span class="blood-pct" id="blood-pct">85%</span>
+          <input id="blood-slider" type="range" min="0" max="100" value="85" orient="vertical" />
+          <button id="blood-tone-btn" class="btn-tone">淡红</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="inspector-card">
+      <!-- 体型调整（捏人系统）面板 -->
+      <div class="panel-block morph-panel">
+        <div class="panel-head">
+          <h2>体型调整（2D 捏人系统）</h2>
+          <div class="morph-head-actions">
+            <span id="morph-perf" class="perf-pill">0.0 ms</span>
+            <button id="btn-reset-morph" class="btn-mini">重置</button>
+          </div>
+        </div>
+
+        <div class="morph-presets" id="morph-presets">
+          <button data-morph-preset="standard" class="btn-chip is-active">标准基型</button>
+          <button data-morph-preset="slender" class="btn-chip">清瘦修长</button>
+          <button data-morph-preset="petite" class="btn-chip">娇小玲珑</button>
+          <button data-morph-preset="tallLeg" class="btn-chip">高挑长腿</button>
+          <button data-morph-preset="burly" class="btn-chip">宽肩魁梧</button>
+          <button data-morph-preset="curvy" class="btn-chip">丰腴珠圆</button>
+          <button data-morph-preset="shredded" class="btn-chip">健美拉丝</button>
+        </div>
+
+        <div class="morph-sliders" id="morph-sliders">
+          <div class="morph-row">
+            <div class="morph-label"><span>身高（头身比）</span><code data-val="height">0.00</code></div>
+            <input type="range" data-axis="height" min="-1" max="1" step="0.02" value="0" />
+            <div class="morph-ends"><span>娇小 6.5头</span><span>高挑 8.5头</span></div>
+          </div>
+          <div class="morph-row">
+            <div class="morph-label"><span>胖瘦（体脂）</span><code data-val="weight">0.00</code></div>
+            <input type="range" data-axis="weight" min="-1" max="1" step="0.02" value="0" />
+            <div class="morph-ends"><span>清瘦纤细</span><span>丰腴壮胖</span></div>
+          </div>
+          <div class="morph-row">
+            <div class="morph-label"><span>肩宽</span><code data-val="shoulder">0.00</code></div>
+            <input type="range" data-axis="shoulder" min="-1" max="1" step="0.02" value="0" />
+            <div class="morph-ends"><span>窄肩削肩</span><span>宽肩虎背</span></div>
+          </div>
+          <div class="morph-row">
+            <div class="morph-label"><span>胯宽 / 臀宽</span><code data-val="hip">0.00</code></div>
+            <input type="range" data-axis="hip" min="-1" max="1" step="0.02" value="0" />
+            <div class="morph-ends"><span>窄胯</span><span>宽胯梨形</span></div>
+          </div>
+          <div class="morph-row">
+            <div class="morph-label"><span>腿长比例</span><code data-val="legRatio">0.00</code></div>
+            <input type="range" data-axis="legRatio" min="-1" max="1" step="0.02" value="0" />
+            <div class="morph-ends"><span>躯干偏长</span><span>三七长腿</span></div>
+          </div>
+          <div class="morph-row">
+            <div class="morph-label"><span>肌量（强壮度 · 线条密度）</span><code data-val="muscleTone">0.00</code></div>
+            <input type="range" data-axis="muscleTone" min="-1" max="1" step="0.02" value="0" />
+            <div class="morph-ends"><span>柔和纤弱</span><span>精壮硬朗</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-block">
+        <h2>游戏事件监听（SDK → 游戏）</h2>
+        <div class="kv-grid">
+          <span>当前悬停</span><code id="ev-hover">-</code>
+          <span>当前选中</span><code id="ev-selected">-</code>
+          <span>所属图层</span><code id="ev-layer">-</code>
+        </div>
+      </div>
+
+      <div class="panel-block">
+        <h2>外部状态驱动测试（游戏 → SDK）</h2>
+        <p class="hint">点击左侧任意部位后，测试用游戏自定义颜色/动画直接驱动该部位：</p>
+        <div class="state-btns">
+          <button data-sim="clear" class="btn-sim">恢复默认</button>
+          <button data-sim="warn" class="btn-sim is-warn">受损（琥珀）</button>
+          <button data-sim="danger" class="btn-sim is-danger">危急（朱红脉冲）</button>
+          <button data-sim="poison" class="btn-sim is-poison">中毒（幽绿）</button>
+        </div>
+        <button id="btn-clear-all" class="btn-outline full-w">清空全部自定义状态</button>
+      </div>
+
+      <div class="panel-block">
+        <h2>当前已加载资产包（按需加载验证）</h2>
+        <pre id="loaded-summary" class="code-box">加载中...</pre>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>

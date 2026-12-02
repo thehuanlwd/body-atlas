@@ -1,0 +1,90 @@
+{
+  "zOrder": [
+    "shen",
+    "pi",
+    "fei",
+    "gan",
+    "dan",
+    "wei",
+    "xin",
+    "xiaochang",
+    "dachang",
+    "yindao",
+    "zigong",
+    "yinnang",
+    "pangguang",
+    "yinjing"
+  ],
+  "organs": {
+    "shen": {
+      "vbW": 280,
+      "vbH": 180,
+      "gender": "both"
+    },
+    "fei": {
+      "vbW": 280,
+      "vbH": 280,
+      "gender": "both"
+    },
+    "pi": {
+      "vbW": 140,
+      "vbH": 180,
+      "gender": "both"
+    },
+    "gan": {
+      "vbW": 280,
+      "vbH": 200,
+      "gender": "both"
+    },
+    "xin": {
+      "vbW": 240,
+      "vbH": 280,
+      "gender": "both"
+    },
+    "dan": {
+      "vbW": 140,
+      "vbH": 160,
+      "gender": "both"
+    },
+    "wei": {
+      "vbW": 240,
+      "vbH": 260,
+      "gender": "both"
+    },
+    "xiaochang": {
+      "vbW": 220,
+      "vbH": 200,
+      "gender": "both"
+    },
+    "dachang": {
+      "vbW": 280,
+      "vbH": 280,
+      "gender": "both"
+    },
+    "yindao": {
+      "vbW": 120,
+      "vbH": 160,
+      "gender": "female"
+    },
+    "zigong": {
+      "vbW": 240,
+      "vbH": 180,
+      "gender": "female"
+    },
+    "yinnang": {
+      "vbW": 120,
+      "vbH": 120,
+      "gender": "male"
+    },
+    "pangguang": {
+      "vbW": 160,
+      "vbH": 150,
+      "gender": "both"
+    },
+    "yinjing": {
+      "vbW": 100,
+      "vbH": 140,
+      "gender": "male"
+    }
+  }
+}

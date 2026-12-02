@@ -1,0 +1,183 @@
+/* @body-atlas/core — 零外部依赖、作用域隔离的宣纸水墨 SVG 渲染样式 */
+.ba-root {
+  --ba-paper: #F4EFE1;
+  --ba-ink: #2C2825;
+  --ba-bone-fill: #EFE9DA;
+  --ba-bone-hover: #E5D6B5;
+  --ba-skin-hover: rgba(196, 138, 58, 0.30);
+  --ba-orifice-fill: rgba(184, 108, 92, 0.42);
+  --ba-orifice-hover: rgba(184, 60, 51, 0.72);
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+  touch-action: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ba-stage {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ba-stage.is-dragging {
+  transition: none;
+}
+
+.ba-svg {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  display: block;
+}
+
+/* 基础人体剪影与墨线 */
+.ba-silhouette-base {
+  fill: #FAF6EB;
+  stroke: none;
+}
+
+.ba-lineart-outer {
+  fill: none;
+  stroke: var(--ba-ink);
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.ba-lineart-inner {
+  fill: none;
+  stroke: var(--ba-ink);
+  stroke-width: 1.1;
+  stroke-opacity: 0.42;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+/* 1. 皮层（17 分区） */
+.ba-skin-zone {
+  fill: transparent;
+  cursor: pointer;
+  transition: fill 0.18s ease, fill-opacity 0.18s ease;
+}
+.ba-skin-zone:hover,
+.ba-skin-zone.is-elevated {
+  fill: var(--ba-skin-hover);
+}
+.ba-skin-seam {
+  fill: none;
+  stroke: #8A7D6B;
+  stroke-width: 1;
+  stroke-dasharray: 4 3;
+  stroke-opacity: 0.55;
+  pointer-events: none;
+}
+
+/* 2. 血层（波形液面） */
+.ba-blood-wave-back {
+  animation: baWaveDriftBack 5.4s linear infinite;
+}
+.ba-blood-wave-front {
+  animation: baWaveDriftFront 3.8s linear infinite;
+}
+@keyframes baWaveDriftBack {
+  from { transform: translateX(0); }
+  to { transform: translateX(-160px); }
+}
+@keyframes baWaveDriftFront {
+  from { transform: translateX(-160px); }
+  to { transform: translateX(0); }
+}
+
+/* 3. 肉层（23 组宣纸肌群，悬停/置顶切换红白肌纤维纹理） */
+.ba-muscle-part {
+  fill: var(--ba-muscle-fill, #E9DFCC);
+  fill-opacity: 0.88;
+  stroke: var(--ba-ink);
+  stroke-width: 0.9;
+  stroke-opacity: 0.55;
+  cursor: pointer;
+  transition: fill-opacity 0.16s ease, stroke-width 0.16s ease;
+}
+.ba-muscle-group:hover .ba-muscle-part,
+.ba-muscle-group.is-elevated .ba-muscle-part,
+.ba-muscle-part:hover,
+.ba-muscle-part.is-elevated {
+  fill: var(--ba-muscle-selected-fill, url(#muscle-fiber-selected));
+  fill-opacity: 1;
+  stroke: #8F2520;
+  stroke-width: 1.4;
+  stroke-opacity: 0.95;
+}
+
+/* 4. 骨层（18 块骨骼；置顶态在血层上方高亮，底层隐藏防重影） */
+.ba-bone-group {
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+.ba-bone-group.is-ghost-hidden {
+  opacity: 0;
+}
+.ba-bone-fill {
+  fill: var(--ba-bone-fill);
+  stroke: none;
+  transition: fill 0.16s ease;
+}
+.ba-bone-ink {
+  fill: var(--ba-ink);
+  fill-opacity: 0.85;
+  pointer-events: none;
+}
+.ba-bone-group.is-elevated .ba-bone-fill,
+.ba-bone-group:hover .ba-bone-fill {
+  fill: var(--ba-bone-hover);
+}
+
+/* 5. 脏腑层（12 项性别专属独立手绘多路径矢量） */
+.ba-organ-wrap {
+  cursor: pointer;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+.ba-organs-layer.has-focus .ba-organ-wrap {
+  opacity: 0.34;
+}
+.ba-organs-layer.has-focus .ba-organ-wrap.is-elevated,
+.ba-organs-layer.has-focus .ba-organ-wrap:hover {
+  opacity: 1;
+  filter: drop-shadow(0 3px 6px rgba(44, 40, 37, 0.26));
+}
+.ba-organ-wrap.is-elevated .organ-shape {
+  stroke: #B83C33 !important;
+  stroke-width: 3.2 !important;
+}
+
+/* 6. 七窍层（无边框色块） */
+.ba-orifice-part {
+  fill: var(--ba-orifice-fill);
+  stroke: none;
+  cursor: pointer;
+  transition: fill 0.16s ease, opacity 0.16s ease;
+}
+.ba-orifice-part:hover,
+.ba-orifice-part.is-elevated {
+  fill: var(--ba-orifice-hover);
+}
+
+/* 通用游戏态脉冲类（可供游戏通过 setPartStates({ className: 'ba-pulse' }) 复用） */
+.ba-pulse {
+  animation: baPulse 1.4s ease-in-out infinite;
+}
+@keyframes baPulse {
+  0%, 100% { opacity: 0.72; }
+  50% { opacity: 1; }
+}

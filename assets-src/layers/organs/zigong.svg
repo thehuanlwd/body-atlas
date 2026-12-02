@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" data-organ-id="zigong" data-gender="female">
+<g class="organ" id="organ-zigong" data-id="zigong" filter="url(#organ-shadow)">
+  <path d="M 54 102 C 66 96, 76 90, 84 84 L 86 92 C 76 98, 66 104, 56 109 Z" fill="#DFA8B6" stroke="#2C2825" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  <path d="M 186 102 C 174 96, 164 90, 156 84 L 154 92 C 164 98, 174 104, 184 109 Z" fill="#DFA8B6" stroke="#2C2825" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  <path class="organ-shape" d="M 34 94 C 22 96, 17 108, 23 118 C 29 127, 45 128, 56 121 C 65 115, 64 101, 53 96 C 47 93, 40 93, 34 94 Z" fill="#E49CB0" stroke="#2C2825" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 32 102 C 38 98, 48 99, 54 105 C 46 106, 38 106, 32 102 Z" fill="#F8CBD7" stroke="none" opacity="0.55" />
+  <path class="organ-shape" d="M 206 94 C 218 96, 223 108, 217 118 C 211 127, 195 128, 184 121 C 175 115, 176 101, 187 96 C 193 93, 200 93, 206 94 Z" fill="#E49CB0" stroke="#2C2825" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208 102 C 202 98, 192 99, 186 105 C 194 106, 202 106, 208 102 Z" fill="#F8CBD7" stroke="none" opacity="0.55" />
+  <path class="organ-shape" d="M 120 30 C 142 30, 158 40, 166 51 C 184 48, 208 53, 222 70 C 231 82, 232 95, 226 104 C 223 100, 221 95, 219 92 C 217 97, 214 101, 211 102 C 212 94, 210 85, 202 77 C 190 67, 174 66, 162 73 C 158 98, 146 123, 137 143 C 138 151, 136 158, 133 162 C 126 166, 114 166, 107 162 C 104 158, 102 151, 103 143 C 94 123, 82 98, 78 73 C 66 66, 50 67, 38 77 C 30 85, 28 94, 29 102 C 26 101, 23 97, 21 92 C 19 95, 17 100, 14 104 C 8 95, 9 82, 18 70 C 32 53, 56 48, 74 51 C 82 40, 98 30, 120 30 Z" fill="#CC6D88" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 94 45 C 109 37, 131 37, 146 45 C 136 54, 104 54, 94 45 Z" fill="#F0A5BA" stroke="none" opacity="0.52" />
+  <path d="M 42 63 C 54 57, 66 56, 76 58 M 198 63 C 186 57, 174 56, 164 58" fill="none" stroke="#F2B0C3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+  <path d="M 158 76 C 154 98, 144 122, 134 144 C 135 151, 133 157, 130 160 C 125 162, 118 163, 114 162 C 124 156, 134 134, 142 108 C 148 92, 152 82, 158 76 Z" fill="#97435D" stroke="none" opacity="0.38" />
+  <path d="M 96 66 C 110 62, 130 62, 144 66 C 136 90, 128 112, 124 134 L 122 154 C 121 156, 119 156, 118 154 L 116 134 C 112 112, 104 90, 96 66 Z" fill="#A54D68" stroke="#7B3149" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity="0.48" />
+  <path d="M 105 144 C 114 148, 126 148, 135 144" fill="none" stroke="#7B3149" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.62" />
+                  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "body-atlas-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Layered SVG body anatomy asset pipeline and Web SDK for game integration.",
+  "scripts": {
+    "build:assets": "node pipeline/build-assets.mjs",
+    "validate:assets": "node pipeline/validate-assets.mjs",
+    "build": "npm run build:assets && npm run validate:assets"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

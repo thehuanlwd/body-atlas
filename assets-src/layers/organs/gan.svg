@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" data-organ-id="gan" data-gender="both">
+<g class="organ" id="organ-gan" data-id="gan" filter="url(#organ-shadow)">
+  <path class="organ-shape" d="M 34 152 C 22 126, 22 86, 38 56 C 56 26, 98 18, 146 24 C 188 29, 232 38, 256 48 C 262 52, 260 62, 248 70 C 222 88, 186 106, 152 120 C 122 132, 92 150, 62 168 C 48 176, 40 166, 34 152 Z" fill="#A3553B" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 48 64 C 66 36, 108 28, 162 34 C 186 37, 210 42, 226 48 C 190 48, 148 48, 108 58 C 78 66, 58 84, 46 106 C 42 90, 43 74, 48 64 Z" fill="#C7775A" stroke="none" opacity="0.44" />
+  <path d="M 36 150 C 44 166, 52 172, 66 164 C 98 144, 134 124, 174 108 C 206 94, 234 78, 252 64 C 228 74, 192 90, 150 108 C 110 124, 78 144, 52 154 C 44 157, 39 155, 36 150 Z" fill="#723623" stroke="none" opacity="0.42" />
+  <path d="M 148 25 C 145 48, 144 74, 142 102 C 141 110, 144 116, 150 119 C 154 112, 156 98, 156 80 C 156 58, 155 40, 156 26 Z" fill="#D8C6B0" stroke="#2C2825" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M 64 118 C 84 110, 106 104, 128 100" fill="none" stroke="#5E2A19" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+                  </g>
+</svg>

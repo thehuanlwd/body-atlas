@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160" data-organ-id="dan" data-gender="both">
+<g class="organ" id="organ-dan" data-id="dan" filter="url(#organ-shadow)">
+  <path class="organ-shape" d="M 76 62 C 84 48, 92 34, 96 18 C 100 16, 106 18, 107 22 C 102 40, 96 58, 92 74 L 96 128 C 92 132, 86 132, 83 128 L 80 78 Z" fill="#4B8450" stroke="#2C2825" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="organ-shape" d="M 84 58 C 66 64, 44 76, 30 94 C 18 109, 20 128, 34 136 C 50 144, 70 134, 80 114 C 88 98, 92 80, 92 66 C 91 60, 88 57, 84 58 Z" fill="#5A9B5F" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 68 74 C 54 82, 40 94, 34 108 C 32 114, 35 120, 41 118 C 48 104, 60 90, 72 80 Z" fill="#8FD094" stroke="none" opacity="0.5" />
+  <path d="M 32 132 C 48 140, 68 130, 78 110 C 84 98, 88 84, 88 74 C 82 94, 70 116, 52 126 C 44 130, 37 132, 32 132 Z" fill="#346338" stroke="none" opacity="0.42" />
+                  </g>
+</svg>

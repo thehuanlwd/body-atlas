@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>骨骼对齐编辑器 · Skeleton Align Editor</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      background: #F4EFE1;
+      color: #2C2825;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      user-select: none;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 18px;
+      background: #FAF6EB;
+      border-bottom: 1px solid #D5CBB5;
+      flex-shrink: 0;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .seal {
+      border: 1.5px solid #B83C33;
+      color: #B83C33;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+    .brand h1 { font-size: 15px; font-weight: 600; }
+    .brand p { font-size: 11px; color: #686056; }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .seg {
+      display: inline-flex;
+      background: #EAE2CE;
+      padding: 2px;
+      border-radius: 8px;
+      border: 1px solid #D5CBB5;
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+      color: #5C5349;
+    }
+    .seg button.is-active { background: #2C2825; color: #FAF6EB; }
+
+    .btn {
+      border: 1px solid #C8BDA5;
+      background: #FAF6EB;
+      color: #2C2825;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .btn:hover { background: #EDE6D3; }
+    .btn-primary {
+      background: #B83C33;
+      border-color: #9A2F27;
+      color: #FAF6EB;
+      font-weight: 600;
+    }
+    .btn-primary:hover { background: #A2322A; }
+    .btn-dark {
+      background: #2C2825;
+      border-color: #2C2825;
+      color: #FAF6EB;
+    }
+    .btn-dark:hover { background: #423C37; }
+
+    .workspace {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr) 310px;
+      min-height: 0;
+    }
+
+    aside {
+      background: #FAF6EB;
+      border-right: 1px solid #D5CBB5;
+      padding: 12px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    aside.right-panel {
+      border-right: 0;
+      border-left: 1px solid #D5CBB5;
+    }
+    .panel-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: #686056;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    .bone-list { display: flex; flex-direction: column; gap: 4px; }
+    .bone-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 8px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: #F4EFE1;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .bone-item:hover { border-color: #C8BDA5; }
+    .bone-item.is-selected {
+      background: #2C2825;
+      color: #FAF6EB;
+    }
+    .bone-item .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: transparent;
+    }
+    .bone-item.is-modified .dot { background: #B83C33; }
+
+    .viewport {
+      position: relative;
+      background: #F4EFE1;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: grab;
+    }
+    .viewport:active { cursor: grabbing; }
+    #stage {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-origin: center center;
+    }
+    #editor-svg { width: 100%; height: 100%; max-height: 100%; }
+
+    .bone-g { cursor: move; }
+    .bone-g .b-fill { fill: #EFE9DA; transition: fill 0.12s; }
+    .bone-g .b-ink { fill: #2C2825; fill-opacity: 0.86; pointer-events: none; }
+    .bone-g:hover .b-fill { fill: #E7D5AE; }
+    .bone-g.is-selected .b-fill { fill: #E5B98A; }
+    .bone-g.is-selected .b-ink { fill: #8F2520; fill-opacity: 1; }
+
+    .status-pill {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(250, 246, 235, 0.94);
+      border: 1px solid #D5CBB5;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 11px;
+      color: #5C5349;
+      pointer-events: none;
+    }
+
+    .card {
+      background: #F4EFE1;
+      border: 1px solid #E2D9C5;
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .ctrl-row {
+      display: grid;
+      grid-template-columns: 46px 1fr 56px;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+    }
+    .ctrl-row input[type="range"] { width: 100%; accent-color: #B83C33; }
+    .ctrl-row input[type="number"] {
+      width: 100%;
+      padding: 3px 5px;
+      border: 1px solid #C8BDA5;
+      border-radius: 5px;
+      background: #FAF6EB;
+      font-size: 12px;
+      color: #2C2825;
+    }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+    }
+    .btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+    .ver-input {
+      width: 100%;
+      padding: 5px 8px;
+      border: 1px solid #C8BDA5;
+      border-radius: 6px;
+      background: #FAF6EB;
+      font-size: 12px;
+    }
+    select.ver-input { cursor: pointer; }
+    .toast {
+      font-size: 11px;
+      line-height: 1.45;
+      padding: 7px 9px;
+      border-radius: 7px;
+      background: #2C2825;
+      color: #FAF6EB;
+      display: none;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+    .toast.is-show { display: block; }
+    .toast.is-err { background: #8F2520; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="seal">骨</span>
+      <div>
+        <h1>骨骼对齐编辑器 · Skeleton Align Editor</h1>
+        <p>直接拖动骨骼对齐人体轮廓 · 支持左右对称联动 · 一键覆盖重建或另存新版本</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="seg" id="gender-seg">
+        <button data-gender="male" class="is-active">男体</button>
+        <button data-gender="female">女体</button>
+      </div>
+      <button id="btn-undo" class="btn">撤销 (Ctrl+Z)</button>
+      <button id="btn-reset-view" class="btn">重置视角</button>
+      <button id="btn-export-json" class="btn">导出 JSON</button>
+      <button id="btn-save-overwrite" class="btn btn-primary">覆盖当前版本并构建</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside>
+      <div class="panel-title">18 块骨骼列表（红点=已微调）</div>
+      <div id="bone-list" class="bone-list"></div>
+    </aside>
+
+    <main class="viewport" id="viewport">
+      <div id="stage">
+        <svg id="editor-svg" viewBox="0 0 560 920" preserveAspectRatio="xMidYMid meet">
+          <g id="ref-body-layer" pointer-events="none">
+            <path id="ref-outer-fill" fill="#FAF6EB" />
+            <path id="ref-outer-stroke" fill="none" stroke="#2C2825" stroke-width="1.8" stroke-opacity="0.72" />
+            <path id="ref-limb-stroke" fill="none" stroke="#2C2825" stroke-width="1.0" stroke-opacity="0.32" />
+            <path id="ref-torso-stroke" fill="none" stroke="#2C2825" stroke-width="1.0" stroke-opacity="0.32" />
+            <line x1="280" y1="15" x2="280" y2="905" stroke="#B83C33" stroke-width="0.8" stroke-dasharray="4 4" stroke-opacity="0.35" />
+          </g>
+          <g id="bones-layer"></g>
+        </svg>
+      </div>
+      <div id="status-pill" class="status-pill">提示：直接拖动任意骨骼调整位置；选中后可用方向键 1px 微调（Shift+方向键 5px）</div>
+    </main>
+
+    <aside class="right-panel">
+      <div class="card">
+        <div class="panel-title">当前选中骨骼</div>
+        <div id="sel-label" style="font-size:13px;font-weight:600;">未选中（点击左侧列表或画布骨骼）</div>
+        <label class="toggle-row">
+          <span>左右四肢骨骼对称联动</span>
+          <input id="chk-mirror" type="checkbox" checked />
+        </label>
+        <label class="toggle-row">
+          <span>参考线稿透明度</span>
+          <input id="ref-opacity" type="range" min="15" max="100" value="72" style="width:120px;" />
+        </label>
+      </div>
+
+      <div class="card" id="tweak-card" style="opacity:0.45;pointer-events:none;">
+        <div class="panel-title">几何变换参数（绕骨骼质心）</div>
+        <div class="ctrl-row"><span>X 偏移</span><input id="sl-dx" type="range" min="-80" max="80" step="0.5" /><input id="num-dx" type="number" step="0.5" /></div>
+        <div class="ctrl-row"><span>Y 偏移</span><input id="sl-dy" type="range" min="-80" max="80" step="0.5" /><input id="num-dy" type="number" step="0.5" /></div>
+        <div class="ctrl-row"><span>X 缩放</span><input id="sl-sx" type="range" min="0.5" max="1.6" step="0.01" /><input id="num-sx" type="number" step="0.01" /></div>
+        <div class="ctrl-row"><span>Y 缩放</span><input id="sl-sy" type="range" min="0.5" max="1.6" step="0.01" /><input id="num-sy" type="number" step="0.01" /></div>
+        <div class="ctrl-row"><span>旋转°</span><input id="sl-r" type="range" min="-45" max="45" step="0.5" /><input id="num-r" type="number" step="0.5" /></div>
+        <div class="btn-grid">
+          <button id="btn-reset-bone" class="btn">重置此骨骼</button>
+          <button id="btn-reset-gender" class="btn">重置当前性别</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="panel-title">版本保存与自动构建工作流</div>
+        <input id="ver-name-input" class="ver-input" placeholder="新版本标签（如 v2_torso_fix）" />
+        <label class="toggle-row">
+          <span>保存新版本时同步设为当前生效</span>
+          <input id="chk-apply-ver" type="checkbox" checked />
+        </label>
+        <button id="btn-save-version" class="btn btn-dark">保存为新版本</button>
+        <div class="panel-title" style="margin-top:6px;">加载历史版本快照</div>
+        <select id="ver-select" class="ver-input"><option value="">-- 暂无历史版本 --</option></select>
+        <button id="btn-load-version" class="btn">加载选中历史版本</button>
+        <div id="toast" class="toast"></div>
+      </div>
+    </aside>
+  </div>
+
+  <script type="module">
+    const SVG_NS = 'http://www.w3.org/2000/svg';
+    const BONE_LABELS = {
+      skull: '颅骨',
+      cervical: '颈椎',
+      scapula: '肩胛骨',
+      sternum_ribs: '胸骨与肋骨',
+      lumbar: '腰椎',
+      pelvis: '骨盆',
+      right_upper_arm_bone: '右上臂骨',
+      left_upper_arm_bone: '左上臂骨',
+      right_forearm_bone: '右前臂骨',
+      left_forearm_bone: '左前臂骨',
+      right_hand_bone: '右手骨',
+      left_hand_bone: '左手骨',
+      right_thigh_bone: '右大腿骨',
+      left_thigh_bone: '左大腿骨',
+      right_lower_leg_bone: '右小腿骨',
+      left_lower_leg_bone: '左小腿骨',
+      right_foot_bone: '右足骨',
+      left_foot_bone: '左足骨',
+    };
+
+    const MIRROR_MAP = {
+      left_upper_arm_bone: 'right_upper_arm_bone',
+      right_upper_arm_bone: 'left_upper_arm_bone',
+      left_forearm_bone: 'right_forearm_bone',
+      right_forearm_bone: 'left_forearm_bone',
+      left_hand_bone: 'right_hand_bone',
+      right_hand_bone: 'left_hand_bone',
+      left_thigh_bone: 'right_thigh_bone',
+      right_thigh_bone: 'left_thigh_bone',
+      left_lower_leg_bone: 'right_lower_leg_bone',
+      right_lower_leg_bone: 'left_lower_leg_bone',
+      left_foot_bone: 'right_foot_bone',
+      right_foot_bone: 'left_foot_bone',
+    };
+
+    const state = {
+      gender: 'male',
+      selectedId: null,
+      body: {},
+      skeleton: {},
+      params: { version: 'skeleton_align_v1', male: {}, female: {} },
+      history: [],
+      zoom: 1,
+      panX: 0,
+      panY: 0,
+    };
+
+    const els = {
+      svg: document.getElementById('editor-svg'),
+      stage: document.getElementById('stage'),
+      viewport: document.getElementById('viewport'),
+      bonesLayer: document.getElementById('bones-layer'),
+      boneList: document.getElementById('bone-list'),
+      refOuterFill: document.getElementById('ref-outer-fill'),
+      refOuterStroke: document.getElementById('ref-outer-stroke'),
+      refLimbStroke: document.getElementById('ref-limb-stroke'),
+      refTorsoStroke: document.getElementById('ref-torso-stroke'),
+      selLabel: document.getElementById('sel-label'),
+      tweakCard: document.getElementById('tweak-card'),
+      chkMirror: document.getElementById('chk-mirror'),
+      refOpacity: document.getElementById('ref-opacity'),
+      statusPill: document.getElementById('status-pill'),
+      toast: document.getElementById('toast'),
+      verNameInput: document.getElementById('ver-name-input'),
+      chkApplyVer: document.getElementById('chk-apply-ver'),
+      verSelect: document.getElementById('ver-select'),
+    };
+
+    const FIELDS = ['dx', 'dy', 'sx', 'sy', 'r'];
+    const fieldEls = Object.fromEntries(
+      FIELDS.map((f) => [f, { sl: document.getElementById('sl-' + f), num: document.getElementById('num-' + f) }])
+    );
+
+    function showToast(msg, isErr = false) {
+      els.toast.textContent = msg;
+      els.toast.classList.toggle('is-err', isErr);
+      els.toast.classList.add('is-show');
+    }
+
+    function defaultParam() {
+      return { dx: 0, dy: 0, sx: 1, sy: 1, r: 0 };
+    }
+
+    function isModified(p) {
+      return Math.abs(p.dx) > 1e-4 || Math.abs(p.dy) > 1e-4 || Math.abs(p.sx - 1) > 1e-4 || Math.abs(p.sy - 1) > 1e-4 || Math.abs(p.r) > 1e-4;
+    }
+
+    function buildTransform(cx, cy, p) {
+      if (!isModified(p)) return '';
+      return `translate(${p.dx.toFixed(2)}, ${p.dy.toFixed(2)}) translate(${cx.toFixed(2)}, ${cy.toFixed(2)}) rotate(${p.r.toFixed(2)}) scale(${p.sx.toFixed(4)}, ${p.sy.toFixed(4)}) translate(${(-cx).toFixed(2)}, ${(-cy).toFixed(2)})`;
+    }
+
+    function pushHistory() {
+      state.history.push(JSON.stringify(state.params));
+      if (state.history.length > 50) state.history.shift();
+    }
+
+    function getParam(gender, bid) {
+      if (!state.params[gender]) state.params[gender] = {};
+      if (!state.params[gender][bid]) state.params[gender][bid] = defaultParam();
+      return state.params[gender][bid];
+    }
+
+    function syncMirror(bid) {
+      if (!els.chkMirror.checked) return;
+      const mirrorId = MIRROR_MAP[bid];
+      if (!mirrorId) return;
+      const p = getParam(state.gender, bid);
+      const mp = getParam(state.gender, mirrorId);
+      mp.dx = Number((-p.dx).toFixed(2));
+      mp.dy = p.dy;
+      mp.sx = p.sx;
+      mp.sy = p.sy;
+      mp.r = Number((-p.r).toFixed(2));
+    }
+
+    function clientToSvg(clientX, clientY) {
+      const pt = els.svg.createSVGPoint();
+      pt.x = clientX;
+      pt.y = clientY;
+      const ctm = els.svg.getScreenCTM();
+      return ctm ? pt.matrixTransform(ctm.inverse()) : { x: 0, y: 0 };
+    }
+
+    function applyStageTransform() {
+      els.stage.style.transform = `translate(${state.panX.toFixed(1)}px, ${state.panY.toFixed(1)}px) scale(${state.zoom.toFixed(3)})`;
+    }
+
+    function renderRefBody() {
+      const b = state.body[state.gender];
+      els.refOuterFill.setAttribute('d', b.outerD);
+      els.refOuterStroke.setAttribute('d', b.outerD);
+      els.refLimbStroke.setAttribute('d', b.limbD || '');
+      els.refTorsoStroke.setAttribute('d', b.torsoD || '');
+    }
+
+    function renderBones() {
+      const skel = state.skeleton[state.gender].bones;
+      els.bonesLayer.innerHTML = '';
+      for (const [bid, b] of Object.entries(skel)) {
+        const p = getParam(state.gender, bid);
+        const g = document.createElementNS(SVG_NS, 'g');
+        g.setAttribute('class', 'bone-g' + (state.selectedId === bid ? ' is-selected' : ''));
+        g.dataset.id = bid;
+        const tf = buildTransform(b.cx, b.cy, p);
+        if (tf) g.setAttribute('transform', tf);
+
+        const fillP = document.createElementNS(SVG_NS, 'path');
+        fillP.setAttribute('class', 'b-fill');
+        fillP.setAttribute('d', b.fillD);
+        const inkP = document.createElementNS(SVG_NS, 'path');
+        inkP.setAttribute('class', 'b-ink');
+        inkP.setAttribute('d', b.inkD);
+        g.appendChild(fillP);
+        g.appendChild(inkP);
+
+        g.addEventListener('pointerdown', (ev) => {
+          if (ev.button !== 0) return;
+          ev.stopPropagation();
+          selectBone(bid);
+          pushHistory();
+          const startSvg = clientToSvg(ev.clientX, ev.clientY);
+          const initDx = p.dx;
+          const initDy = p.dy;
+          const onMove = (mev) => {
+            const curSvg = clientToSvg(mev.clientX, mev.clientY);
+            p.dx = Number((initDx + (curSvg.x - startSvg.x)).toFixed(1));
+            p.dy = Number((initDy + (curSvg.y - startSvg.y)).toFixed(1));
+            syncMirror(bid);
+            updateBoneTransformsOnly();
+            syncInspector();
+          };
+          const onUp = () => {
+            window.removeEventListener('pointermove', onMove);
+            window.removeEventListener('pointerup', onUp);
+            renderBoneList();
+          };
+          window.addEventListener('pointermove', onMove);
+          window.addEventListener('pointerup', onUp);
+        });
+
+        els.bonesLayer.appendChild(g);
+      }
+    }
+
+    function updateBoneTransformsOnly() {
+      const skel = state.skeleton[state.gender].bones;
+      els.bonesLayer.querySelectorAll('.bone-g').forEach((g) => {
+        const bid = g.dataset.id;
+        const b = skel[bid];
+        const p = getParam(state.gender, bid);
+        const tf = buildTransform(b.cx, b.cy, p);
+        if (tf) g.setAttribute('transform', tf);
+        else g.removeAttribute('transform');
+        g.classList.toggle('is-selected', state.selectedId === bid);
+      });
+    }
+
+    function renderBoneList() {
+      const skel = state.skeleton[state.gender].bones;
+      els.boneList.innerHTML = '';
+      for (const bid of Object.keys(skel)) {
+        const p = getParam(state.gender, bid);
+        const item = document.createElement('div');
+        item.className = 'bone-item' + (state.selectedId === bid ? ' is-selected' : '') + (isModified(p) ? ' is-modified' : '');
+        item.innerHTML = `<span>${BONE_LABELS[bid] || bid}</span><span class="dot"></span>`;
+        item.addEventListener('click', () => selectBone(bid));
+        els.boneList.appendChild(item);
+      }
+    }
+
+    function syncInspector() {
+      if (!state.selectedId) {
+        els.selLabel.textContent = '未选中（点击左侧列表或画布骨骼）';
+        els.tweakCard.style.opacity = '0.45';
+        els.tweakCard.style.pointerEvents = 'none';
+        return;
+      }
+      const p = getParam(state.gender, state.selectedId);
+      els.selLabel.textContent = `${BONE_LABELS[state.selectedId] || state.selectedId} (${state.selectedId})`;
+      els.tweakCard.style.opacity = '1';
+      els.tweakCard.style.pointerEvents = 'auto';
+      for (const f of FIELDS) {
+        fieldEls[f].sl.value = p[f];
+        fieldEls[f].num.value = p[f];
+      }
+      els.statusPill.textContent = `${BONE_LABELS[state.selectedId]} | dx:${p.dx} dy:${p.dy} sx:${p.sx} sy:${p.sy} r:${p.r}°`;
+    }
+
+    function selectBone(bid) {
+      state.selectedId = bid;
+      updateBoneTransformsOnly();
+      renderBoneList();
+      syncInspector();
+    }
+
+    // 绑定滑杆与数字输入
+    for (const f of FIELDS) {
+      const applyVal = (raw) => {
+        if (!state.selectedId) return;
+        const p = getParam(state.gender, state.selectedId);
+        p[f] = Number(raw);
+        syncMirror(state.selectedId);
+        updateBoneTransformsOnly();
+        syncInspector();
+        renderBoneList();
+      };
+      fieldEls[f].sl.addEventListener('pointerdown', () => pushHistory());
+      fieldEls[f].sl.addEventListener('input', (e) => applyVal(e.target.value));
+      fieldEls[f].num.addEventListener('change', (e) => {
+        pushHistory();
+        applyVal(e.target.value);
+      });
+    }
+
+    // 性别切换
+    document.querySelectorAll('#gender-seg button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#gender-seg button').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        state.gender = btn.dataset.gender;
+        renderRefBody();
+        renderBones();
+        renderBoneList();
+        syncInspector();
+      });
+    });
+
+    // 参考透明度
+    els.refOpacity.addEventListener('input', () => {
+      const op = Number(els.refOpacity.value) / 100;
+      els.refOuterStroke.setAttribute('stroke-opacity', op.toFixed(2));
+      els.refLimbStroke.setAttribute('stroke-opacity', (op * 0.45).toFixed(2));
+      els.refTorsoStroke.setAttribute('stroke-opacity', (op * 0.45).toFixed(2));
+    });
+
+    // 撤销 / 重置
+    function undo() {
+      if (!state.history.length) return;
+      state.params = JSON.parse(state.history.pop());
+      updateBoneTransformsOnly();
+      renderBoneList();
+      syncInspector();
+    }
+    document.getElementById('btn-undo').addEventListener('click', undo);
+
+    document.getElementById('btn-reset-bone').addEventListener('click', () => {
+      if (!state.selectedId) return;
+      pushHistory();
+      state.params[state.gender][state.selectedId] = defaultParam();
+      syncMirror(state.selectedId);
+      updateBoneTransformsOnly();
+      renderBoneList();
+      syncInspector();
+    });
+
+    document.getElementById('btn-reset-gender').addEventListener('click', () => {
+      pushHistory();
+      for (const bid of Object.keys(state.skeleton[state.gender].bones)) {
+        state.params[state.gender][bid] = defaultParam();
+      }
+      updateBoneTransformsOnly();
+      renderBoneList();
+      syncInspector();
+    });
+
+    // 键盘微调与撤销
+    window.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') {
+        e.preventDefault();
+        undo();
+        return;
+      }
+      if (!state.selectedId || ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return;
+      const step = e.shiftKey ? 5 : 1;
+      const p = getParam(state.gender, state.selectedId);
+      if (e.key === 'ArrowLeft') { e.preventDefault(); pushHistory(); p.dx = Number((p.dx - step).toFixed(1)); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); pushHistory(); p.dx = Number((p.dx + step).toFixed(1)); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); pushHistory(); p.dy = Number((p.dy - step).toFixed(1)); }
+      else if (e.key === 'ArrowDown') { e.preventDefault(); pushHistory(); p.dy = Number((p.dy + step).toFixed(1)); }
+      else return;
+      syncMirror(state.selectedId);
+      updateBoneTransformsOnly();
+      renderBoneList();
+      syncInspector();
+    });
+
+    // 画布缩放与平移
+    els.viewport.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      state.zoom = Math.max(0.6, Math.min(4, state.zoom * (e.deltaY < 0 ? 1.12 : 0.89)));
+      applyStageTransform();
+    }, { passive: false });
+    els.viewport.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0) return;
+      const sx = e.clientX - state.panX;
+      const sy = e.clientY - state.panY;
+      const onMove = (me) => { state.panX = me.clientX - sx; state.panY = me.clientY - sy; applyStageTransform(); };
+      const onUp = () => { window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); };
+      window.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+    });
+    document.getElementById('btn-reset-view').addEventListener('click', () => {
+      state.zoom = 1; state.panX = 0; state.panY = 0; applyStageTransform();
+    });
+
+    // 导出 JSON 兜底
+    document.getElementById('btn-export-json').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(state.params, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'skeleton_align_params.json';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    // ── 本地 API 打通：覆盖当前版本 / 保存新版本 / 加载历史版本 ──
+    async function refreshVersionList() {
+      try {
+        const res = await fetch('/api/versions?target=skeleton');
+        const json = await res.json();
+        if (!json.ok) return;
+        if (!json.versions.length) {
+          els.verSelect.innerHTML = '<option value="">-- 暂无历史版本 --</option>';
+          return;
+        }
+        els.verSelect.innerHTML = json.versions
+          .map((v) => `<option value="${v.name}">${v.name}</option>`)
+          .join('');
+      } catch {}
+    }
+
+    async function saveToServer(mode) {
+      try {
+        const payload = {
+          target: 'skeleton',
+          mode,
+          versionName: els.verNameInput.value.trim(),
+          applyAsCurrent: els.chkApplyVer.checked,
+          data: state.params,
+        };
+        const res = await fetch('/api/save-align', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const json = await res.json();
+        if (!json.ok) throw new Error(json.error || '保存失败');
+        const lines = [];
+        if (json.savedVersionPath) lines.push(`已存档新版本：${json.savedVersionPath}`);
+        if (json.savedCurrentPath) lines.push(`已更新生效配置：${json.savedCurrentPath}`);
+        if (json.build) lines.push(`自动构建与校验通过（${json.build.elapsedMs} ms）\n刷新 apps/demo/ 即可看到最新骨骼对齐效果！`);
+        showToast(lines.join('\n'));
+        await refreshVersionList();
+      } catch (err) {
+        showToast(`保存失败：${err.message}\n请确认通过 node scripts/dev-server.mjs 启动服务。`, true);
+      }
+    }
+
+    document.getElementById('btn-save-overwrite').addEventListener('click', () => saveToServer('overwrite'));
+    document.getElementById('btn-save-version').addEventListener('click', () => saveToServer('version'));
+    document.getElementById('btn-load-version').addEventListener('click', async () => {
+      const name = els.verSelect.value;
+      if (!name) return;
+      try {
+        const res = await fetch(`/api/version-file?name=${encodeURIComponent(name)}`);
+        const json = await res.json();
+        if (!json.ok) throw new Error(json.error);
+        pushHistory();
+        state.params = json.data;
+        updateBoneTransformsOnly();
+        renderBoneList();
+        syncInspector();
+        showToast(`已加载历史版本：${name}\n（如需生效请点击「覆盖当前版本并构建」）`);
+      } catch (err) {
+        showToast(`加载失败：${err.message}`, true);
+      }
+    });
+
+    // 启动加载：直接读取 assets-src/（零数据冗余）
+    async function init() {
+      const [mBody, fBody, mSkel, fSkel, alignRes] = await Promise.all([
+        fetch('/assets-src/body/male.json').then((r) => r.json()),
+        fetch('/assets-src/body/female.json').then((r) => r.json()),
+        fetch('/assets-src/layers/skeleton/male.json').then((r) => r.json()),
+        fetch('/assets-src/layers/skeleton/female.json').then((r) => r.json()),
+        fetch('/assets-src/align/skeleton_align_params.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      ]);
+      state.body = { male: mBody, female: fBody };
+      state.skeleton = { male: mSkel, female: fSkel };
+      if (alignRes) state.params = alignRes;
+      renderRefBody();
+      renderBones();
+      renderBoneList();
+      syncInspector();
+      await refreshVersionList();
+    }
+
+    init();
+  </script>
+</body>
+</html>

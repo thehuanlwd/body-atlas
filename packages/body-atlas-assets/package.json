@@ -1,0 +1,10 @@
+{
+  "name": "@body-atlas/assets",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Compiled gender- and layer-split SVG anatomy data bundles for Web games.",
+  "exports": {
+    "./manifest.json": "./manifest.json",
+    "./*": "./*"
+  }
+}

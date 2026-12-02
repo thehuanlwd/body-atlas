@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" data-organ-id="wei" data-gender="both">
+<g class="organ" id="organ-wei" data-id="wei" filter="url(#organ-shadow)">
+  <path class="organ-shape" d="M 118 22 C 126 20, 136 20, 142 24 L 140 62 C 156 52, 180 54, 196 72 C 214 92, 218 130, 206 164 C 192 200, 158 220, 118 218 C 92 216, 74 206, 60 202 C 48 200, 42 208, 44 218 C 46 228, 60 234, 78 234 C 84 238, 84 248, 76 250 C 48 250, 26 238, 24 216 C 22 192, 38 178, 60 176 C 80 174, 96 178, 116 172 C 138 164, 148 144, 144 120 C 140 100, 128 84, 118 70 Z" fill="#E29542" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 118 22 C 125 18, 136 18, 142 24 C 136 27, 125 27, 118 22 Z" fill="#A35D1C" stroke="#2C2825" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 156 66 C 174 62, 192 76, 200 104 C 206 128, 202 154, 190 174 C 194 146, 192 114, 178 90 C 170 78, 162 70, 156 66 Z" fill="#F7C47B" stroke="none" opacity="0.48" />
+  <path d="M 196 174 C 180 202, 148 216, 110 214 C 86 212, 70 202, 56 198 C 80 198, 108 204, 136 200 C 166 196, 184 186, 196 174 Z" fill="#B0651E" stroke="none" opacity="0.4" />
+  <path d="M 164 114 C 168 136, 164 158, 148 176 M 180 124 C 182 146, 174 168, 156 184 M 122 188 C 106 192, 90 192, 76 188" fill="none" stroke="#8A4A14" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" />
+                  </g>
+</svg>

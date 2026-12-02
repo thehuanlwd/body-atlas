@@ -1,0 +1,302 @@
+{
+  "schemaVersion": "1.0.0",
+  "viewBox": "0 0 560 920",
+  "genders": [
+    "male",
+    "female"
+  ],
+  "shared": {
+    "defs": {
+      "path": "shared/defs.svg",
+      "bytes": 12229
+    }
+  },
+  "assets": {
+    "male": {
+      "base": {
+        "path": "male/base.json",
+        "bytes": 78350
+      },
+      "skin": {
+        "path": "male/skin.json",
+        "partCount": 17,
+        "partIds": [
+          "head",
+          "neck",
+          "chest",
+          "abdomen",
+          "pelvis_zone",
+          "right_upper_arm",
+          "right_forearm",
+          "right_hand",
+          "left_upper_arm",
+          "left_forearm",
+          "left_hand",
+          "right_thigh",
+          "right_calf",
+          "right_foot",
+          "left_thigh",
+          "left_calf",
+          "left_foot"
+        ],
+        "bytes": 2622
+      },
+      "flesh": {
+        "path": "male/flesh.json",
+        "partCount": 23,
+        "partIds": [
+          "neck",
+          "groin",
+          "upperTrapezius",
+          "gastrocnemius",
+          "tibialis",
+          "soleus",
+          "outerQuadricep",
+          "rectusFemoris",
+          "innerQuadricep",
+          "innerThigh",
+          "wristExtensors",
+          "wristFlexors",
+          "longHeadBicep",
+          "shortHeadBicep",
+          "obliques",
+          "lowerAbdominals",
+          "upperAbdominals",
+          "midLowerPectoralis",
+          "upperPectoralis",
+          "anteriorDeltoid",
+          "lateralDeltoid",
+          "hands",
+          "feet"
+        ],
+        "bytes": 11889
+      },
+      "skeleton": {
+        "path": "male/skeleton.json",
+        "partCount": 18,
+        "partIds": [
+          "skull",
+          "cervical",
+          "scapula",
+          "sternum_ribs",
+          "lumbar",
+          "pelvis",
+          "right_upper_arm_bone",
+          "left_upper_arm_bone",
+          "right_forearm_bone",
+          "left_forearm_bone",
+          "right_hand_bone",
+          "left_hand_bone",
+          "right_thigh_bone",
+          "left_thigh_bone",
+          "right_lower_leg_bone",
+          "left_lower_leg_bone",
+          "right_foot_bone",
+          "left_foot_bone"
+        ],
+        "bytes": 94143
+      },
+      "organs": {
+        "path": "male/organs.json",
+        "partCount": 12,
+        "partIds": [
+          "shen",
+          "pi",
+          "fei",
+          "gan",
+          "dan",
+          "wei",
+          "xin",
+          "xiaochang",
+          "dachang",
+          "yinnang",
+          "pangguang",
+          "yinjing"
+        ],
+        "bytes": 26452
+      },
+      "orifices": {
+        "path": "male/orifices.json",
+        "partCount": 6,
+        "partIds": [
+          "right_eye",
+          "left_eye",
+          "nose",
+          "mouth",
+          "right_ear",
+          "left_ear"
+        ],
+        "bytes": 1449
+      },
+      "morph": {
+        "path": "male/morph.json",
+        "axes": [
+          "height",
+          "weight",
+          "shoulder",
+          "hip",
+          "legRatio",
+          "muscleTone"
+        ],
+        "targets": [
+          "height_pos",
+          "height_neg",
+          "weight_pos",
+          "weight_neg",
+          "shoulder_pos",
+          "shoulder_neg",
+          "hip_pos",
+          "hip_neg",
+          "legRatio_pos",
+          "legRatio_neg",
+          "muscleTone_pos",
+          "muscleTone_neg"
+        ],
+        "bytes": 802811
+      }
+    },
+    "female": {
+      "base": {
+        "path": "female/base.json",
+        "bytes": 78629
+      },
+      "skin": {
+        "path": "female/skin.json",
+        "partCount": 17,
+        "partIds": [
+          "head",
+          "neck",
+          "chest",
+          "abdomen",
+          "pelvis_zone",
+          "right_upper_arm",
+          "right_forearm",
+          "right_hand",
+          "left_upper_arm",
+          "left_forearm",
+          "left_hand",
+          "right_thigh",
+          "right_calf",
+          "right_foot",
+          "left_thigh",
+          "left_calf",
+          "left_foot"
+        ],
+        "bytes": 2628
+      },
+      "flesh": {
+        "path": "female/flesh.json",
+        "partCount": 23,
+        "partIds": [
+          "neck",
+          "groin",
+          "upperAbdominals",
+          "gastrocnemius",
+          "tibialis",
+          "soleus",
+          "outerQuadricep",
+          "rectusFemoris",
+          "innerQuadricep",
+          "innerThigh",
+          "lowerAbdominals",
+          "obliques",
+          "wristFlexors",
+          "wristExtensors",
+          "shortHeadBicep",
+          "longHeadBicep",
+          "midLowerPectoralis",
+          "upperPectoralis",
+          "anteriorDeltoid",
+          "lateralDeltoid",
+          "upperTrapezius",
+          "hands",
+          "feet"
+        ],
+        "bytes": 11118
+      },
+      "skeleton": {
+        "path": "female/skeleton.json",
+        "partCount": 18,
+        "partIds": [
+          "skull",
+          "cervical",
+          "scapula",
+          "sternum_ribs",
+          "lumbar",
+          "pelvis",
+          "right_upper_arm_bone",
+          "left_upper_arm_bone",
+          "right_forearm_bone",
+          "left_forearm_bone",
+          "right_hand_bone",
+          "left_hand_bone",
+          "right_thigh_bone",
+          "left_thigh_bone",
+          "right_lower_leg_bone",
+          "left_lower_leg_bone",
+          "right_foot_bone",
+          "left_foot_bone"
+        ],
+        "bytes": 86271
+      },
+      "organs": {
+        "path": "female/organs.json",
+        "partCount": 12,
+        "partIds": [
+          "shen",
+          "pi",
+          "fei",
+          "gan",
+          "dan",
+          "wei",
+          "xin",
+          "xiaochang",
+          "dachang",
+          "yindao",
+          "zigong",
+          "pangguang"
+        ],
+        "bytes": 28038
+      },
+      "orifices": {
+        "path": "female/orifices.json",
+        "partCount": 6,
+        "partIds": [
+          "right_eye",
+          "left_eye",
+          "nose",
+          "mouth",
+          "right_ear",
+          "left_ear"
+        ],
+        "bytes": 1454
+      },
+      "morph": {
+        "path": "female/morph.json",
+        "axes": [
+          "height",
+          "weight",
+          "shoulder",
+          "hip",
+          "legRatio",
+          "muscleTone"
+        ],
+        "targets": [
+          "height_pos",
+          "height_neg",
+          "weight_pos",
+          "weight_neg",
+          "shoulder_pos",
+          "shoulder_neg",
+          "hip_pos",
+          "hip_neg",
+          "legRatio_pos",
+          "legRatio_neg",
+          "muscleTone_pos",
+          "muscleTone_neg"
+        ],
+        "bytes": 758627
+      }
+    }
+  }
+}

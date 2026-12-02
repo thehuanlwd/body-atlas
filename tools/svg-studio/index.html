@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVG Studio · 统一分层对齐与变形编辑器</title>
+  <link rel="stylesheet" href="./studio.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="seal" id="studio-badge">骨</span>
+      <div>
+        <h1>SVG Studio · 统一分层对齐与变形编辑器</h1>
+        <p>树状图层组 · 8 向 Gizmo · 组/单部件 TPS 锚点与 M×N 晶格网 · 全量 Undo/Redo · 烘焙写回源文件</p>
+      </div>
+    </div>
+    <div class="top-bar">
+      <select id="preset-select" class="select-pill" title="切换业务插件预设">
+        <option value="skeleton">插件：骨骼 (18 骨)</option>
+        <option value="organs">插件：脏腑 (12 脏腑)</option>
+        <option value="muscle">插件：肌肉 (23 肌群)</option>
+      </select>
+      <div class="seg" id="gender-seg">
+        <button data-gender="male" class="is-active">男体</button>
+        <button data-gender="female">女体</button>
+      </div>
+      <button id="btn-undo" class="btn" disabled>撤销 (Ctrl+Z)</button>
+      <button id="btn-redo" class="btn" disabled>重做 (Ctrl+Y)</button>
+      <button id="btn-reset-view" class="btn">重置视角</button>
+      <button id="btn-export-json" class="btn">导出 JSON</button>
+      <button id="btn-save-overwrite" class="btn btn-primary">覆盖当前并构建</button>
+    </div>
+  </header>
+
+  <div class="align-toolbar">
+    <div id="warp-mode-bar" class="seg">
+      <button data-mode="transform" class="is-active" title="常规 8 向 Gizmo 变换">常规变换 (V)</button>
+      <button data-mode="tps" title="对选中部件或文件夹组生成可控密度 TPS 锚点">TPS 锚点 (T)</button>
+      <button data-mode="lattice" title="对选中部件或文件夹组生成自定义 M×N 晶格网">晶格网 (W)</button>
+    </div>
+
+    <!-- 常规变换子工具栏 -->
+    <div id="transform-subbar" class="subbar">
+      <span class="sep"></span>
+      <button class="btn" data-align="centerX" title="对齐到人体水平中轴 (x=280)">水平居中</button>
+      <button class="btn" data-align="centerY">垂直居中</button>
+      <button class="btn" data-align="alignLeft">左对齐</button>
+      <button class="btn" data-align="alignRight">右对齐</button>
+      <button class="btn" data-align="reset">重置选中</button>
+      <label class="toggle-row" style="gap:5px;margin-left:4px;">
+        <input id="chk-snap" type="checkbox" checked />
+        <span class="lbl">中轴磁吸</span>
+      </label>
+    </div>
+
+    <!-- TPS 锚点显式子工具栏 -->
+    <div id="tps-subbar" class="subbar" style="display:none;">
+      <span class="sep"></span>
+      <div id="tps-subtool-seg" class="seg">
+        <button data-subtool="move" class="is-active" title="拖动锚点形变">移动</button>
+        <button data-subtool="add" title="点击画布任意处添加新锚点（也可 Shift+点击）">✚ 加钉</button>
+        <button data-subtool="delete" title="点击锚点直接删除（也可右键或按 Delete）">✕ 删钉</button>
+      </div>
+      <span class="sep"></span>
+      <span class="lbl">密度：</span>
+      <input id="tps-pin-count" type="number" min="3" max="32" value="8" class="mini-num" />
+      <button id="btn-gen-tps" class="btn btn-primary">沿轮廓生成</button>
+      <button id="btn-bake-tps" class="btn btn-dark" title="将当前变形定型并沿最新边线重采样锚点">应用定型</button>
+      <button id="btn-reset-tps" class="btn" title="所有锚点回到原位">全部归位</button>
+      <button id="btn-clear-tps" class="btn">清空</button>
+      <button id="btn-global-tps" class="btn" style="display:none;">全身肌肉预设</button>
+    </div>
+
+    <!-- M×N 晶格网显式子工具栏 -->
+    <div id="lattice-subbar" class="subbar" style="display:none;">
+      <span class="sep"></span>
+      <span class="lbl">网格：</span>
+      <input id="lat-cols" type="number" min="1" max="6" value="3" title="列数" class="mini-num" />
+      <span class="lbl">×</span>
+      <input id="lat-rows" type="number" min="1" max="6" value="3" title="行数" class="mini-num" />
+      <button id="btn-gen-lattice" class="btn btn-primary">生成晶格网</button>
+      <button id="btn-bake-lattice" class="btn btn-dark" title="将当前变形定型并围绕新轮廓重建规整网格">应用定型</button>
+      <button id="btn-reset-lattice" class="btn" title="全部网格点回到初始位置">全部归位</button>
+      <button id="btn-clear-lattice" class="btn">清除</button>
+    </div>
+
+    <!-- 全局画布与镜像开关 -->
+    <div class="toolbar-right">
+      <span class="sep"></span>
+      <label class="toggle-pill" title="用人体外轮廓裁剪超出的部件边缘（肌肉模式默认开启）">
+        <input id="chk-silhouette-clip" type="checkbox" />
+        <span>轮廓裁剪</span>
+      </label>
+      <label class="toggle-pill" title="开启后，在 TPS 锚点或晶格网模式下，以当前选中 SVG 或组的中线为轴镜像同步控制另一侧锚点">
+        <input id="chk-mirror-op" type="checkbox" />
+        <span>镜像操作</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="workspace">
+    <aside>
+      <div class="panel-head">
+        <span class="panel-title">图层树（支持文件夹组变形）</span>
+        <span style="display:inline-flex;gap:4px;">
+          <button id="btn-group-sel" class="btn btn-xs" title="将当前多选部件打包为新文件夹组">选区打组</button>
+          <button id="btn-new-folder" class="btn btn-xs">+ 组</button>
+        </span>
+      </div>
+      <div id="solo-banner" class="solo-banner">
+        <span id="solo-banner-text">独显模式</span>
+        <button id="btn-exit-solo" class="btn btn-xs">退出独显</button>
+      </div>
+      <input id="layer-search" class="search-input" placeholder="筛选部件名或 ID..." />
+      <div id="layer-list" class="layer-list"></div>
+    </aside>
+
+    <main class="viewport" id="viewport">
+      <div id="stage">
+        <svg id="studio-svg" viewBox="0 0 560 920" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <clipPath id="studio-body-clip">
+              <path id="studio-clip-path" />
+            </clipPath>
+          </defs>
+          <g id="ref-body-layer" pointer-events="none">
+            <path id="ref-outer-fill" fill="#FAF6EB" />
+            <path id="ref-outer-stroke" fill="none" stroke="#2C2825" stroke-width="1.8" stroke-opacity="0.72" />
+            <path id="ref-limb-stroke" fill="none" stroke="#2C2825" stroke-width="1.0" stroke-opacity="0.32" />
+            <path id="ref-torso-stroke" fill="none" stroke="#2C2825" stroke-width="1.0" stroke-opacity="0.32" />
+            <line x1="280" y1="12" x2="280" y2="908" stroke="#B83C33" stroke-width="0.8" stroke-dasharray="4 4" stroke-opacity="0.32" />
+          </g>
+          <g id="nodes-layer"></g>
+          <g id="ref-top-outline" pointer-events="none" style="display:none;">
+            <path id="ref-top-outer-stroke" fill="none" stroke="#2C2825" stroke-width="1.8" stroke-opacity="0.82" />
+            <path id="ref-top-limb-stroke" fill="none" stroke="#2C2825" stroke-width="1.0" stroke-opacity="0.36" />
+            <path id="ref-top-torso-stroke" fill="none" stroke="#2C2825" stroke-width="1.0" stroke-opacity="0.36" />
+          </g>
+          <g id="overlay-layer"></g>
+        </svg>
+      </div>
+      <div id="status-pill" class="status-pill">单击部件或文件夹选中目标，切到 TPS 锚点(T) 或 晶格网(W) 即可对单部件或整组变形</div>
+    </main>
+
+    <aside class="right-panel">
+      <div class="card">
+        <div class="panel-title">当前目标与底图参考</div>
+        <div id="sel-summary" style="font-size:12px;font-weight:600;line-height:1.4;">未选中</div>
+        <label class="toggle-row">
+          <span>轮廓参考透明度</span>
+          <input id="ref-opacity" type="range" min="15" max="100" value="72" style="width:110px;" />
+        </label>
+        <div id="plugin-panel"></div>
+      </div>
+
+      <!-- AI 部件任务面板（job-panel.js 挂载点） -->
+      <details class="card jp-card" id="job-panel-card">
+        <summary class="panel-title jp-summary">AI 部件任务 · AI Part Job</summary>
+        <div id="job-panel"></div>
+      </details>
+
+      <!-- 常规模式：精确数值微调 -->
+      <div class="card" id="num-card" style="opacity:0.45;pointer-events:none;">
+        <div class="panel-title">精确数值微调（常规变换）</div>
+        <div class="num-grid">
+          <label class="num-field">中心 X (tx)<input id="num-tx" type="number" step="0.5" /></label>
+          <label class="num-field">中心 Y (ty)<input id="num-ty" type="number" step="0.5" /></label>
+          <label class="num-field">X 缩放 (sx)<input id="num-sx" type="number" step="0.01" /></label>
+          <label class="num-field">Y 缩放 (sy)<input id="num-sy" type="number" step="0.01" /></label>
+          <label class="num-field">旋转角度 (°)<input id="num-r" type="number" step="0.5" /></label>
+        </div>
+      </div>
+
+      <!-- 变形器模式：显式锚点 / 晶格网数据检视面板 -->
+      <div class="card" id="deformer-card" style="display:none;">
+        <div class="panel-head">
+          <span class="panel-title" id="deformer-card-title">变形器数据面板</span>
+          <span id="deformer-stats" style="font-size:11px;color:#B83C33;font-weight:600;"></span>
+        </div>
+        <div id="deformer-target-info" style="font-size:11px;color:#686056;">尚未为当前选中目标生成变形器</div>
+        <!-- 单点精确坐标编辑 -->
+        <div id="pin-edit-row" class="pin-edit-row" style="display:none;">
+          <span id="pin-edit-lbl" style="font-size:11px;font-weight:600;">#1</span>
+          <input id="pin-edit-x" type="number" step="0.5" class="mini-num" title="当前 X" />
+          <input id="pin-edit-y" type="number" step="0.5" class="mini-num" title="当前 Y" />
+          <button id="btn-pin-reset" class="btn btn-xs">归位</button>
+          <button id="btn-pin-del" class="btn btn-xs">删</button>
+        </div>
+        <!-- 锚点列表 -->
+        <div id="pin-data-list" class="pin-data-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="panel-title">版本快照与烘焙写回</div>
+        <input id="ver-name-input" class="ver-input" placeholder="新版本标签（如 v2_aligned）" />
+        <label class="toggle-row">
+          <span>存新版本时同步设为生效</span>
+          <input id="chk-apply-ver" type="checkbox" checked />
+        </label>
+        <button id="btn-save-version" class="btn btn-dark">保存为新版本</button>
+        <div class="panel-title" style="margin-top:4px;">历史版本回滚</div>
+        <select id="ver-select" class="ver-input"><option value="">-- 暂无历史版本 --</option></select>
+        <button id="btn-load-version" class="btn">加载选中版本</button>
+        <div id="toast" class="toast"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="ai-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 id="ai-modal-title">AI 部件重绘入口</h3>
+      <div id="ai-modal-path" class="modal-sub"></div>
+      <textarea id="ai-prompt-input" rows="2" placeholder="输入希望大模型重绘该部件的修改意图..."></textarea>
+      <textarea id="ai-svg-input" class="modal-code" placeholder="当前部件 SVG 源码（可粘贴大模型重绘后的 SVG 片段实时替换）"></textarea>
+      <div id="ai-status" class="modal-sub"></div>
+      <div class="modal-actions">
+        <button id="ai-btn-copy" class="btn">复制上下文给大模型</button>
+        <button id="ai-btn-apply" class="btn btn-primary">应用新 SVG（可撤销）</button>
+        <button id="ai-btn-close" class="btn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./studio.js"></script>
+  <script type="module" src="./job-panel.js"></script>
+  <script type="module" src="./align-preview.js"></script>
+  <script type="module" src="./versions-panel.js"></script>
+</body>
+</html>

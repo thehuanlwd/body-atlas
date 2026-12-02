@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Build and validate on asset save",
+      "trigger": "PostFileSave",
+      "description": "保存 assets-src 下的 SVG 或 JSON 时自动构建并校验资产",
+      "matcher": "assets-src[\\\\/].*\\.(svg|json)$",
+      "action": {
+        "type": "command",
+        "command": "npm run build",
+        "timeout": 120
+      }
+    }
+  ]
+}

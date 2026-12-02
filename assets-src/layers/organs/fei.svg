@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" data-organ-id="fei" data-gender="both">
+<g class="organ" id="organ-fei" data-id="fei" filter="url(#organ-shadow)">
+
+  <path class="organ-shape" d="M 129 14 C 135 12, 145 12, 151 14 L 150 92 L 174 114 C 176 119, 173 127, 166 129 L 140 109 L 114 129 C 107 127, 104 119, 106 114 L 130 92 Z" fill="#E4A8AA" stroke="#2C2825" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 129 14 C 135 10, 145 10, 151 14 C 145 17, 135 17, 129 14 Z" fill="#9A5A60" stroke="#2C2825" stroke-width="1.6" />
+  <path d="M 135 20 L 135 90" fill="none" stroke="#F7D0D0" stroke-width="3.0" opacity="0.55" stroke-linecap="round" />
+  <path d="M 130 24 C 136 26, 144 26, 150 24 M 130 33 C 136 35, 144 35, 150 33 M 130 42 C 136 44, 144 44, 150 42 M 130 51 C 136 53, 144 53, 150 51 M 130 60 C 136 62, 144 62, 150 60 M 130 69 C 136 71, 144 71, 150 69 M 130 78 C 136 80, 144 80, 150 78 M 130 87 C 136 89, 144 89, 150 87 M 123 99 C 127 103, 131 106, 135 108 M 116 106 C 120 110, 124 113, 128 115 M 157 99 C 153 103, 149 106, 145 108 M 164 106 C 160 110, 156 113, 152 115" fill="none" stroke="#7A3D43" stroke-width="1.35" opacity="0.72" stroke-linecap="round" />
+  <path class="organ-shape" d="M 118 46 C 104 34, 84 42, 68 68 C 48 100, 32 146, 26 196 C 23 224, 28 242, 42 246 C 58 250, 82 238, 102 222 C 116 210, 126 194, 128 170 C 130 144, 126 112, 126 84 C 126 64, 124 52, 118 46 Z" fill="#D98A8D" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 102 56 C 88 54, 72 74, 58 108 C 48 134, 42 162, 40 186 C 50 162, 64 128, 80 96 C 92 74, 102 64, 102 56 Z" fill="#EEB2B4" opacity="0.44" />
+  <path d="M 30 220 C 32 238, 40 245, 56 244 C 76 240, 98 224, 114 206 C 124 194, 128 176, 126 154 C 120 182, 104 206, 80 222 C 60 234, 40 236, 30 220 Z" fill="#B06066" opacity="0.36" />
+  <path d="M 35 144 C 66 156, 98 158, 127 150 M 76 155 C 65 186, 54 216, 43 245" fill="none" stroke="#5E2A30" stroke-width="1.65" opacity="0.72" stroke-linecap="round" />
+  <path class="organ-shape" d="M 162 46 C 176 34, 196 42, 212 68 C 232 100, 248 146, 254 196 C 257 224, 252 242, 238 246 C 222 250, 198 238, 178 226 C 170 220, 166 214, 170 206 C 182 192, 184 166, 174 146 C 164 128, 154 114, 154 88 C 154 66, 156 52, 162 46 Z" fill="#D98A8D" stroke="#2C2825" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 178 56 C 192 54, 208 74, 222 108 C 232 134, 238 162, 240 186 C 230 162, 216 128, 200 96 C 188 74, 178 64, 178 56 Z" fill="#EEB2B4" opacity="0.42" />
+  <path d="M 250 220 C 248 238, 240 245, 224 244 C 204 240, 184 228, 172 216 C 184 222, 206 232, 226 232 C 238 232, 246 228, 250 220 Z" fill="#B06066" opacity="0.36" />
+  <path d="M 244 134 C 222 166, 198 194, 172 220" fill="none" stroke="#5E2A30" stroke-width="1.65" opacity="0.72" stroke-linecap="round" />
+
+                  </g>
+</svg>

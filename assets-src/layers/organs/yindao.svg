@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" data-organ-id="yindao" data-gender="female">
+<g class="organ" id="organ-yindao" data-id="yindao" filter="url(#organ-shadow)">
+  <path class="organ-shape" d="M 34 22 C 48 14, 72 14, 86 22 C 89 34, 84 48, 82 68 C 80 94, 78 118, 73 136 C 68 145, 52 145, 47 136 C 42 118, 40 94, 38 68 C 36 48, 31 34, 34 22 Z" fill="#937BB9" stroke="#2C2825" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 40 24 C 52 19, 68 19, 80 24 C 72 32, 48 32, 40 24 Z" fill="#6B5491" stroke="#2C2825" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+  <path d="M 47 36 C 45 66, 47 98, 51 128" fill="none" stroke="#CBBBE8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.48" />
+  <path d="M 82 28 C 84 46, 80 74, 77 104 C 75 120, 72 132, 68 139 C 70 124, 72 98, 74 68 C 75 48, 77 34, 82 28 Z" fill="#654E8C" stroke="none" opacity="0.42" />
+  <path d="M 60 34 L 60 132" fill="none" stroke="#5D4782" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.42" />
+  <path d="M 43 48 C 51 53, 56 52, 60 49 C 64 52, 69 53, 77 48 M 43 68 C 51 73, 56 72, 60 69 C 64 72, 69 73, 77 68 M 44 88 C 52 93, 56 92, 60 89 C 64 92, 68 93, 76 88 M 46 108 C 53 112, 57 111, 60 109 C 63 111, 67 112, 74 108 M 49 126 C 54 129, 66 129, 71 126" fill="none" stroke="#58427D" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity="0.58" />
+                  </g>
+</svg>

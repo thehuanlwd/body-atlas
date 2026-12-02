@@ -1,0 +1,259 @@
+{
+  "version": "skeleton_align_v1",
+  "male": {
+    "skull": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "cervical": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "scapula": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "sternum_ribs": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "lumbar": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "pelvis": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_upper_arm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_upper_arm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_forearm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_forearm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_hand_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_hand_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_thigh_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_thigh_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_lower_leg_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_lower_leg_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_foot_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_foot_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    }
+  },
+  "female": {
+    "skull": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "cervical": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "scapula": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "sternum_ribs": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "lumbar": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "pelvis": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_upper_arm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_upper_arm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_forearm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_forearm_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_hand_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_hand_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_thigh_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_thigh_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_lower_leg_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_lower_leg_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "right_foot_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    },
+    "left_foot_bone": {
+      "dx": 0,
+      "dy": 0,
+      "sx": 1,
+      "sy": 1,
+      "r": 0
+    }
+  }
+}
