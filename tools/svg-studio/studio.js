@@ -1679,8 +1679,8 @@ els.presetSelect.addEventListener('change', (e) => {
 
 async function init() {
   const [mBody, fBody] = await Promise.all([
-    fetch('/assets-src/body/male.json').then((r) => r.json()),
-    fetch('/assets-src/body/female.json').then((r) => r.json()),
+    fetch('../../assets-src/body/male.json').then((r) => r.json()),
+    fetch('../../assets-src/body/female.json').then((r) => r.json()),
   ]);
   store.bodyProfiles = { male: mBody, female: fBody };
   let initialPreset = 'skeleton';

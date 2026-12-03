@@ -34,7 +34,7 @@ import {
 import { errorMessage } from './job-panel.logic.mjs';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
-const META_URL = '/assets-src/layers/organs/meta.json';
+const META_URL = '../../assets-src/layers/organs/meta.json';
 
 const FIELD_UI = Object.freeze({
   tx: { label: 'X offset', slider: [-560, 560, 1], step: 0.5 },

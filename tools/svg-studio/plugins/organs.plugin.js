@@ -35,15 +35,15 @@ export const organsPlugin = {
 
   async load(store) {
     const [meta, alignParams] = await Promise.all([
-      fetch('/assets-src/layers/organs/meta.json').then((r) => r.json()),
-      fetch('/assets-src/align/organ_align_params.json').then((r) => r.json()),
+      fetch('../../assets-src/layers/organs/meta.json').then((r) => r.json()),
+      fetch('../../assets-src/align/organ_align_params.json').then((r) => r.json()),
     ]);
     this._meta = meta;
     this._svgs = {};
     this._lastRawParams = alignParams;
     await Promise.all(
       Object.keys(meta.organs).map(async (oid) => {
-        const txt = await fetch(`/assets-src/layers/organs/${oid}.svg`).then((r) => r.text());
+        const txt = await fetch(`../../assets-src/layers/organs/${oid}.svg`).then((r) => r.text());
         const m = txt.match(/<svg\b[^>]*>([\s\S]*?)<\/svg>/i);
         this._svgs[oid] = m ? m[1].trim() : '';
       })

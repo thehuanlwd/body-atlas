@@ -55,9 +55,9 @@ export const skeletonPlugin = {
 
   async load(store) {
     const [mSkel, fSkel, alignParams] = await Promise.all([
-      fetch('/assets-src/layers/skeleton/male.json').then((r) => r.json()),
-      fetch('/assets-src/layers/skeleton/female.json').then((r) => r.json()),
-      fetch('/assets-src/align/skeleton_align_params.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      fetch('../../assets-src/layers/skeleton/male.json').then((r) => r.json()),
+      fetch('../../assets-src/layers/skeleton/female.json').then((r) => r.json()),
+      fetch('../../assets-src/align/skeleton_align_params.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);
     this._raw = { male: mSkel.bones, female: fSkel.bones };
     this.applyExternalParams(store, alignParams || { version: 'skeleton_align_v1', male: {}, female: {} });

@@ -40,9 +40,9 @@ export const musclePlugin = {
 
   async load(store) {
     const [metaFile, polysFile, alignParams] = await Promise.all([
-      fetch('/assets-src/layers/flesh/muscle-meta.json').then((r) => r.json()),
-      fetch('/assets-src/layers/flesh/source-polys.json').then((r) => r.json()),
-      fetch('/assets-src/align/muscle_align_params_final.json').then((r) => r.json()),
+      fetch('../../assets-src/layers/flesh/muscle-meta.json').then((r) => r.json()),
+      fetch('../../assets-src/layers/flesh/source-polys.json').then((r) => r.json()),
+      fetch('../../assets-src/align/muscle_align_params_final.json').then((r) => r.json()),
     ]);
     this._metaFile = metaFile;
     this._polysFile = polysFile;
