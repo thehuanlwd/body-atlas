@@ -1,0 +1,27 @@
+{
+  "0": [
+    "{name} is still twitching. Not in the good way.",
+    "{name} woke up, looked down, and screamed. Politely.",
+    "Something is very wrong with {name}, and it is not the weather."
+  ],
+  "1": [
+    "{name} stands up. Then falls over. Then stands up again.",
+    "Technically {name} is alive. Technically."
+  ],
+  "2": [
+    "{name} is walking, mostly in the right direction.",
+    "Not what {name} ordered, but {name} will make do."
+  ],
+  "3": [
+    "{name} looks decent! A few parts feel a little off.",
+    "Good enough for a haunted house, says {name}."
+  ],
+  "4": [
+    "{name} is impressed. Very small complaints about the knees.",
+    "Nearly perfect work. {name} gave a tiny, spooky clap."
+  ],
+  "5": [
+    "IT'S ALIVE!",
+    "{name} has never felt more undead. Five tombstones!"
+  ]
+}

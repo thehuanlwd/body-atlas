@@ -7,7 +7,8 @@
   "scripts": {
     "build:assets": "node pipeline/build-assets.mjs",
     "validate:assets": "node pipeline/validate-assets.mjs",
-    "build": "npm run build:assets && npm run validate:assets"
+    "build": "npm run build:assets && npm run validate:assets",
+    "test:ghoul": "node --test apps/ghoul-hospital/test/*.test.mjs"
   },
   "engines": {
     "node": ">=18.0.0"

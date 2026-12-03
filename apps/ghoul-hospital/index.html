@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghoul Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <svg id="world" viewBox="0 0 1600 900" width="1600" height="900" xmlns="http://www.w3.org/2000/svg"></svg>
+
+    <aside id="left-panel" class="panel">
+      <h2>Supplies</h2>
+      <button id="btn-hoist" class="btn" type="button">Hoist (15 coins)</button>
+      <div id="coins" class="coins">Coins: 100</div>
+      <!-- 标本冰箱：舞台坐标系，与左面板同一原点 -->
+      <svg id="fridge-svg" viewBox="0 0 200 900" width="200" height="900" xmlns="http://www.w3.org/2000/svg"></svg>
+    </aside>
+
+    <aside id="right-panel" class="panel">
+      <h2>Controls</h2>
+      <h4>View</h4>
+      <button id="btn-zoom" class="btn" type="button">Full Body</button>
+      <!-- 放大镜头下看不到器械盘，针线从这里拿；全身镜头下隐藏 -->
+      <div id="dock" style="display:none">
+        <h4>Instruments</h4>
+        <button id="btn-dock-needle" class="btn tool" type="button">Needle &amp; Thread</button>
+        <button id="btn-dock-key" class="btn tool" type="button">Twister (wind-up key)</button>
+      </div>
+      <button id="btn-switch" class="btn btn-switch" type="button">Throw the Switch</button>
+      <p class="keys">Scroll: zoom in / out<br>Click a limb: zoom to it<br>Click muscle: peel it open<br>Open muscle: sew it shut with the needle<br>Twister key: wind a part until it says PERFECT<br>Tool in hand: right-click or Esc puts it back</p>
+    </aside>
+
+    <svg id="overlay" viewBox="0 0 1600 900" width="1600" height="900" xmlns="http://www.w3.org/2000/svg">
+      <g id="cam-overlay">
+        <g id="fx-layer"></g>
+        <g id="held-layer"></g>
+      </g>
+    </svg>
+
+    <div id="hint" aria-live="polite"></div>
+    <div id="tooltip"></div>
+    <div id="toast" aria-live="assertive"></div>
+    <div id="flash"></div>
+    <div id="modal"></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

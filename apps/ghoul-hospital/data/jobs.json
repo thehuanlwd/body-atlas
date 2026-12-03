@@ -1,0 +1,690 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "count-bonewick",
+      "patientName": "Count Bonewick",
+      "monsterType": "vampire",
+      "request": "My heart stopped beating centuries ago. I'd like one that glows a little.",
+      "reward": 120,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "xin",
+          "tiers": [
+            "Cursed",
+            "Spectral"
+          ]
+        },
+        {
+          "type": "keep",
+          "partId": "skull"
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "lady-nocturne",
+      "patientName": "Lady Nocturne",
+      "monsterType": "vampire",
+      "request": "Something is off with my rib cage. Swap it, and please nothing withered.",
+      "reward": 90,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "sternum_ribs"
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "baron-fangsworth",
+      "patientName": "Baron Fangsworth",
+      "monsterType": "vampire",
+      "request": "Keep my skull, it has my best side. A fresh liver, though, and make it ghostly.",
+      "reward": 140,
+      "clauses": [
+        {
+          "type": "keep",
+          "partId": "skull"
+        },
+        {
+          "type": "require",
+          "partId": "gan",
+          "tiers": [
+            "Spectral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sir-gloomsby",
+      "patientName": "Sir Gloomsby",
+      "monsterType": "vampire",
+      "request": "My stomach never agrees with dinner. Replace it and do not crack it.",
+      "reward": 70,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "wei"
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "viscount-paleton",
+      "patientName": "Viscount Paleton",
+      "monsterType": "vampire",
+      "request": "A cursed pelvis would suit my dance routine. The rest can stay as is.",
+      "reward": 110,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "pelvis",
+          "tiers": [
+            "Cursed"
+          ]
+        },
+        {
+          "type": "keep",
+          "partId": "xin"
+        }
+      ]
+    },
+    {
+      "id": "madame-dusk",
+      "patientName": "Madame Dusk",
+      "monsterType": "vampire",
+      "request": "New lungs for night flying. Spectral if you have them. No cursed bits at all.",
+      "reward": 160,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "fei",
+          "tiers": [
+            "Spectral"
+          ]
+        },
+        {
+          "type": "forbid",
+          "tier": "Cursed"
+        },
+        {
+          "type": "replace",
+          "partId": "fei"
+        }
+      ]
+    },
+    {
+      "id": "fred-shambles",
+      "patientName": "Fred Shambles",
+      "monsterType": "zombie",
+      "request": "I keep losing my left arm. Put in a better upper arm bone, any kind but withered.",
+      "reward": 60,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "left_upper_arm_bone"
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "gertie-groan",
+      "patientName": "Gertie Groan",
+      "monsterType": "zombie",
+      "request": "Replace the small intestine, please. Keep my heart, I am attached to it.",
+      "reward": 80,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "xiaochang"
+        },
+        {
+          "type": "keep",
+          "partId": "xin"
+        }
+      ]
+    },
+    {
+      "id": "mortimer-moldy",
+      "patientName": "Mortimer Moldy",
+      "monsterType": "zombie",
+      "request": "I want a withered spleen. It matches my mood. Nothing spectral, I get spooked.",
+      "reward": 50,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "pi",
+          "tiers": [
+            "Withered"
+          ]
+        },
+        {
+          "type": "forbid",
+          "tier": "Spectral"
+        }
+      ]
+    },
+    {
+      "id": "dr-dribble",
+      "patientName": "Dr. Dribble",
+      "monsterType": "zombie",
+      "request": "My bladder has seen better decades. Swap it and keep the original skull.",
+      "reward": 75,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "pangguang"
+        },
+        {
+          "type": "keep",
+          "partId": "skull"
+        }
+      ]
+    },
+    {
+      "id": "nancy-nibbles",
+      "patientName": "Nancy Nibbles",
+      "monsterType": "zombie",
+      "request": "Femur, either side, cursed or spectral. I want to kick things with style.",
+      "reward": 130,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "right_thigh_bone",
+          "tiers": [
+            "Cursed",
+            "Spectral"
+          ]
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "bob-rotten",
+      "patientName": "Bob Rotten",
+      "monsterType": "zombie",
+      "request": "Give me a new liver and a new stomach. Cracked is fine, I am not picky.",
+      "reward": 100,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "gan"
+        },
+        {
+          "type": "replace",
+          "partId": "wei"
+        }
+      ]
+    },
+    {
+      "id": "pharaoh-pip",
+      "patientName": "Pharaoh Pip",
+      "monsterType": "mummy",
+      "request": "Under all these wraps I need a spectral rib cage. Keep the heart wrapped and original.",
+      "reward": 150,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "sternum_ribs",
+          "tiers": [
+            "Spectral"
+          ]
+        },
+        {
+          "type": "keep",
+          "partId": "xin"
+        }
+      ]
+    },
+    {
+      "id": "sethi-wrapped",
+      "patientName": "Sethi the Wrapped",
+      "monsterType": "mummy",
+      "request": "Replace both lungs. Nothing withered, I am dry enough already.",
+      "reward": 85,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "fei"
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "auntie-tuti",
+      "patientName": "Auntie Tuti",
+      "monsterType": "mummy",
+      "request": "A cursed skull for my hat collection. I love my pelvis, do not touch it.",
+      "reward": 125,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "skull",
+          "tiers": [
+            "Cursed"
+          ]
+        },
+        {
+          "type": "keep",
+          "partId": "pelvis"
+        }
+      ]
+    },
+    {
+      "id": "ramses-junior",
+      "patientName": "Ramses Junior",
+      "monsterType": "mummy",
+      "request": "My kidneys are ancient. New ones please, and none of the cracked kind.",
+      "reward": 95,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "shen"
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "cleo-crumbs",
+      "patientName": "Cleo Crumbs",
+      "monsterType": "mummy",
+      "request": "Hands off my original gallbladder. Everything else is up for negotiation.",
+      "reward": 45,
+      "clauses": [
+        {
+          "type": "keep",
+          "partId": "dan"
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "bandage-bill",
+      "patientName": "Bandage Bill",
+      "monsterType": "mummy",
+      "request": "Swap my large intestine for something spectral. I like a little drama.",
+      "reward": 110,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "dachang",
+          "tiers": [
+            "Spectral"
+          ]
+        },
+        {
+          "type": "replace",
+          "partId": "dachang"
+        }
+      ]
+    },
+    {
+      "id": "wolfgang-woof",
+      "patientName": "Wolfgang Woof",
+      "monsterType": "werewolf",
+      "request": "Full moon is tonight. I need a cursed forearm bone, left side, and no withered stuff.",
+      "reward": 115,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "left_forearm_bone",
+          "tiers": [
+            "Cursed"
+          ]
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "hairy-harriet",
+      "patientName": "Hairy Harriet",
+      "monsterType": "werewolf",
+      "request": "Both thigh bones swapped for the chase. Keep my original skull, it is very hairy.",
+      "reward": 105,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "left_thigh_bone"
+        },
+        {
+          "type": "replace",
+          "partId": "right_thigh_bone"
+        },
+        {
+          "type": "keep",
+          "partId": "skull"
+        }
+      ]
+    },
+    {
+      "id": "fenrir-junior",
+      "patientName": "Fenrir Junior",
+      "monsterType": "werewolf",
+      "request": "I howl a lot. Replace my lungs with something spectral, please.",
+      "reward": 135,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "fei",
+          "tiers": [
+            "Spectral"
+          ]
+        },
+        {
+          "type": "replace",
+          "partId": "fei"
+        }
+      ]
+    },
+    {
+      "id": "luna-howlett",
+      "patientName": "Luna Howlett",
+      "monsterType": "werewolf",
+      "request": "A cursed heart would make the pack respect me. Nothing cracked, though.",
+      "reward": 145,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "xin",
+          "tiers": [
+            "Cursed"
+          ]
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "growlin-gus",
+      "patientName": "Growlin' Gus",
+      "monsterType": "werewolf",
+      "request": "My stomach is always empty. Fix it, and leave the liver alone.",
+      "reward": 65,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "wei"
+        },
+        {
+          "type": "keep",
+          "partId": "gan"
+        }
+      ]
+    },
+    {
+      "id": "bristle-ben",
+      "patientName": "Bristle Ben",
+      "monsterType": "werewolf",
+      "request": "Spine trouble. New lumbar vertebrae, withered or cursed is fine by me.",
+      "reward": 90,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "lumbar",
+          "tiers": [
+            "Withered",
+            "Cursed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wispy-winnie",
+      "patientName": "Wispy Winnie",
+      "monsterType": "ghost",
+      "request": "I am mostly see-through already. A spectral skull would complete the look.",
+      "reward": 100,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "skull",
+          "tiers": [
+            "Spectral"
+          ]
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "sir-boo-boo",
+      "patientName": "Sir Boo-Boo",
+      "monsterType": "ghost",
+      "request": "Replace my left hand bones. I keep dropping my chains.",
+      "reward": 55,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "left_hand_bone"
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "phantom-phil",
+      "patientName": "Phantom Phil",
+      "monsterType": "ghost",
+      "request": "Keep my heart, change my liver. Cursed, spectral, whichever floats.",
+      "reward": 120,
+      "clauses": [
+        {
+          "type": "keep",
+          "partId": "xin"
+        },
+        {
+          "type": "require",
+          "partId": "gan",
+          "tiers": [
+            "Cursed",
+            "Spectral"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lady-whisper",
+      "patientName": "Lady Whisper",
+      "monsterType": "ghost",
+      "request": "A new cervical spine so I can turn my head around properly. Nothing withered.",
+      "reward": 85,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "cervical"
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "moaning-marge",
+      "patientName": "Moaning Marge",
+      "monsterType": "ghost",
+      "request": "I moan better with new lungs. And a cursed pelvis, if that is not too much.",
+      "reward": 170,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "fei"
+        },
+        {
+          "type": "require",
+          "partId": "pelvis",
+          "tiers": [
+            "Cursed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spooky-stan",
+      "patientName": "Spooky Stan",
+      "monsterType": "ghost",
+      "request": "Swap the gallbladder and keep the skull. That is all, thank you.",
+      "reward": 40,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "dan"
+        },
+        {
+          "type": "keep",
+          "partId": "skull"
+        }
+      ]
+    },
+    {
+      "id": "hazel-brewster",
+      "patientName": "Hazel Brewster",
+      "monsterType": "witch",
+      "request": "My cauldron elbow is acting up. Replace the right forearm and do not make it cracked.",
+      "reward": 70,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "right_forearm_bone"
+        },
+        {
+          "type": "forbid",
+          "tier": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "granny-cackle",
+      "patientName": "Granny Cackle",
+      "monsterType": "witch",
+      "request": "A cursed small intestine, please. For potions. Do not ask which.",
+      "reward": 140,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "xiaochang",
+          "tiers": [
+            "Cursed"
+          ]
+        },
+        {
+          "type": "replace",
+          "partId": "xiaochang"
+        }
+      ]
+    },
+    {
+      "id": "morgana-moss",
+      "patientName": "Morgana Moss",
+      "monsterType": "witch",
+      "request": "Spectral rib cage, original heart. Anything else you want to change is on the house.",
+      "reward": 155,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "sternum_ribs",
+          "tiers": [
+            "Spectral"
+          ]
+        },
+        {
+          "type": "keep",
+          "partId": "xin"
+        }
+      ]
+    },
+    {
+      "id": "wanda-warts",
+      "patientName": "Wanda Warts",
+      "monsterType": "witch",
+      "request": "New kidneys, either kind, but no withered ones. I have enough wrinkles.",
+      "reward": 80,
+      "clauses": [
+        {
+          "type": "replace",
+          "partId": "shen"
+        },
+        {
+          "type": "forbid",
+          "tier": "Withered"
+        }
+      ]
+    },
+    {
+      "id": "tilly-toadstool",
+      "patientName": "Tilly Toadstool",
+      "monsterType": "witch",
+      "request": "I need a withered spleen for a pickle recipe and a new stomach to eat it.",
+      "reward": 95,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "pi",
+          "tiers": [
+            "Withered"
+          ]
+        },
+        {
+          "type": "replace",
+          "partId": "wei"
+        }
+      ]
+    },
+    {
+      "id": "brewella-black",
+      "patientName": "Brewella Black",
+      "monsterType": "witch",
+      "request": "Replace my skull with a cursed or spectral one. Hats look better on it.",
+      "reward": 175,
+      "clauses": [
+        {
+          "type": "require",
+          "partId": "skull",
+          "tiers": [
+            "Cursed",
+            "Spectral"
+          ]
+        },
+        {
+          "type": "replace",
+          "partId": "skull"
+        }
+      ]
+    }
+  ]
+}

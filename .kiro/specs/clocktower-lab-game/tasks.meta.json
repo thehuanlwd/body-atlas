@@ -1,0 +1,2105 @@
+{
+  "pbtResults": {
+    "3.5 编写阶段状态机的性质测试（`test/phase.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228353476
+    },
+    "3.2 编写拉链进度的性质测试（`test/zipper.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228375315
+    },
+    "1.4 编写 Batch_Seed 单射的性质测试（`test/rng.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228383743
+    },
+    "2.3 编写坐标变换往返的性质测试（`test/transform.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228407064
+    },
+    "4.2 编写备用尸体分配的性质测试（`test/spares.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228666686
+    },
+    "5.2 编写每帧步数上限的性质测试（`test/physics.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228678364
+    },
+    "5.8 编写淘汰选择的性质测试（`test/loose-cap.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228690797
+    },
+    "6.6 编写候选分公式的性质测试（`test/evaluator-scoring.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228723119
+    },
+    "6.2 编写英文文案格式的性质测试（`test/text.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228730221
+    },
+    "7.2 编写 Ecto 流失的性质测试（`test/economy.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228914679
+    },
+    "8.2 编写工单板选取的性质测试（`test/jobs.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228950471
+    },
+    "6.11 编写 Scored_Part 选择的性质测试（`test/evaluator-clauses.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228974568
+    },
+    "7.6 编写标本罐的性质测试（`test/jars.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796228984348
+    },
+    "6.3 编写评语确定性选择的性质测试（`test/text.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796229569826
+    },
+    "4.3 编写吊装补间的性质测试（`test/spares.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796229570944
+    },
+    "5.3 编写物理边界不变量的性质测试（`test/physics.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796229712029
+    },
+    "6.12 编写条款语义的性质测试（`test/evaluator-clauses.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796229940468
+    },
+    "7.3 编写投掷速度上限的性质测试（`test/economy.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796230051002
+    },
+    "6.7 编写评价输出方程与范围的性质测试（`test/evaluator-scoring.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796230473511
+    },
+    "4.4 编写属性抽取确定性的性质测试（`test/spares.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796230681552
+    },
+    "6.8 编写满意度单调的性质测试（`test/evaluator-scoring.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796231147541
+    },
+    "5.4 编写物理收敛的性质测试（`test/physics.test.mjs`）": {
+      "status": "failed",
+      "failingExample": "forAll: property failed (property threw) seed: 3735928559 (0xdeadbeef) iteration: 68 caseSeed: 1811920547 (0x6bffb6a3) input: scatter, 22 bodies (散落分布)  error: after 900 steps, 1 of 22 bodies are still awake",
+      "lastRunTimestamp": 1796230801746
+    },
+    "4.5 编写属性频率分布的性质测试（`test/spares.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796273242864
+    },
+    "6.9 编写移近目标不降低精度的性质测试（`test/evaluator-scoring.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796273287396
+    },
+    "6.14 编写顺序无关与确定性的性质测试（`test/evaluator-clauses.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796273294533
+    },
+    "5.5 编写物理确定性的性质测试（`test/physics.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796273308613
+    },
+    "4.6 编写 Cracked 缺口的性质测试（`test/spares.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796273632228
+    },
+    "9.5 编写拉链驱动缝合与重开的性质测试（`test/session-flow.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796273856602
+    },
+    "9.12 编写 Slash 命中判定的性质测试（`test/session-parts.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796275015637
+    },
+    "9.6 编写锁定阶段忽略操作的性质测试（`test/session-flow.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796279060941
+    },
+    "9.13 编写切开生成且幂等的性质测试（`test/session-parts.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796279361187
+    },
+    "9.7 编写接诊初始化的性质测试（`test/session-flow.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796279375608
+    },
+    "9.8 编写金币累加不变量的性质测试（`test/session-flow.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796279678291
+    },
+    "9.14 编写实例身份不变的性质测试（`test/session-parts.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796282084938
+    },
+    "9.9 编写拉链未全开时皮瓣全合的性质测试（`test/session-flow.test.mjs`）": {
+      "status": "passed",
+      "lastRunTimestamp": 1796282289570
+    }
+  },
+  "executionHistory": {
+    "1.1 创建 `apps/ghoul-hospital/` 目录骨架与 `src/config.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225426773
+      },
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225444770
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542126
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226564605
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226789094
+      }
+    ],
+    "1.2 实现 `src/logic/rng.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225426879
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542225
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226804262
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227029200
+      }
+    ],
+    "1.3 实现手写性质测试工具 `test/pbt.mjs`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225426928
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542296
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227670635
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227963834
+      }
+    ],
+    "1.4 编写 Batch_Seed 单射的性质测试（`test/rng.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225426981
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542357
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228235751
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228526899
+      }
+    ],
+    "1.5 编写 rng 单元测试（`test/rng.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427044
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542422
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229403278
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229744707
+      }
+    ],
+    "2.1 实现 `src/logic/geometry.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427106
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542524
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226804385
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227029283
+      }
+    ],
+    "2.2 实现 `src/logic/transform.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427177
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542643
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226804486
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227029379
+      }
+    ],
+    "2.3 编写坐标变换往返的性质测试（`test/transform.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427227
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542773
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228235827
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228526999
+      }
+    ],
+    "2.4 实现 `src/logic/parts.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427277
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542831
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227671320
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227963960
+      }
+    ],
+    "2.5 编写几何与部件表单元测试（`test/geometry.test.mjs`、`test/parts.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427333
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542890
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228235899
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228527127
+      }
+    ],
+    "3.1 实现 `src/logic/zipper.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427388
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226542996
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226804578
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227029547
+      }
+    ],
+    "3.2 编写拉链进度的性质测试（`test/zipper.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427471
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543053
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228235975
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228527793
+      }
+    ],
+    "3.3 编写拉链单元测试（`test/zipper.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427522
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543113
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229403773
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229744865
+      }
+    ],
+    "3.4 实现 `src/logic/phase.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427608
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543172
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226804651
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227029630
+      }
+    ],
+    "3.5 编写阶段状态机的性质测试（`test/phase.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427663
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543242
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228236093
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228527870
+      }
+    ],
+    "4.1 实现 `src/logic/spares.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427725
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543320
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227671405
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227964043
+      }
+    ],
+    "4.2 编写备用尸体分配的性质测试（`test/spares.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427794
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543379
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228540476
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228752669
+      }
+    ],
+    "4.3 编写吊装补间的性质测试（`test/spares.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427853
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543440
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229403870
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229745000
+      }
+    ],
+    "4.4 编写属性抽取确定性的性质测试（`test/spares.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427929
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543499
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230518640
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796231423759
+      }
+    ],
+    "4.5 编写属性频率分布的性质测试（`test/spares.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225427977
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543569
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273089690
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273513604
+      }
+    ],
+    "4.6 编写 Cracked 缺口的性质测试（`test/spares.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428049
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543655
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273532189
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274047622
+      }
+    ],
+    "4.7 编写分配单元测试（`test/spares.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428145
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543718
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274463686
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279142688
+      }
+    ],
+    "5.1 实现 `src/logic/physics.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428199
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543781
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227048162
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227655266
+      }
+    ],
+    "5.2 编写每帧步数上限的性质测试（`test/physics.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428250
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543857
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228540856
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228752885
+      }
+    ],
+    "5.3 编写物理边界不变量的性质测试（`test/physics.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428300
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226543941
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229403957
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229745073
+      }
+    ],
+    "5.4 编写物理收敛的性质测试（`test/physics.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428376
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544004
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230518778
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796271940888
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796271941129
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273076706
+      }
+    ],
+    "5.5 编写物理确定性的性质测试（`test/physics.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428425
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544072
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273089781
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273513707
+      }
+    ],
+    "5.6 编写物理单元测试（`test/physics.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428473
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544138
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273532281
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274047721
+      }
+    ],
+    "5.7 实现 `src/logic/loose-cap.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428524
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544199
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227048276
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227655539
+      }
+    ],
+    "5.8 编写淘汰选择的性质测试（`test/loose-cap.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428577
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544283
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228540928
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228753065
+      }
+    ],
+    "6.1 实现 `src/logic/text.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428656
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544339
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227671496
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227964125
+      }
+    ],
+    "6.2 编写英文文案格式的性质测试（`test/text.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428721
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544397
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228541120
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228753307
+      }
+    ],
+    "6.3 编写评语确定性选择的性质测试（`test/text.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428778
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544478
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229404261
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229745147
+      }
+    ],
+    "6.4 编写文案单元测试（`test/text.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428846
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544554
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230518905
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796231423995
+      }
+    ],
+    "6.5 实现 `src/logic/evaluator.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428904
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544647
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227671614
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227964205
+      }
+    ],
+    "6.6 编写候选分公式的性质测试（`test/evaluator-scoring.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225428979
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544705
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228541194
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228753867
+      }
+    ],
+    "6.7 编写评价输出方程与范围的性质测试（`test/evaluator-scoring.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429032
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544769
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229752218
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230504937
+      }
+    ],
+    "6.8 编写满意度单调的性质测试（`test/evaluator-scoring.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429084
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544839
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230519034
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796231424138
+      }
+    ],
+    "6.9 编写移近目标不降低精度的性质测试（`test/evaluator-scoring.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429137
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544907
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273089847
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273513778
+      }
+    ],
+    "6.10 编写评价器单元测试（`test/evaluator-scoring.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429192
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226544971
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273532369
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274047846
+      }
+    ],
+    "6.11 编写 Scored_Part 选择的性质测试（`test/evaluator-clauses.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429251
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545036
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228763381
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229389597
+      }
+    ],
+    "6.12 编写条款语义的性质测试（`test/evaluator-clauses.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429325
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545109
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229752293
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230505181
+      }
+    ],
+    "6.13 编写属性不影响精度的性质测试（`test/evaluator-clauses.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429375
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545175
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230519159
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796231424288
+      }
+    ],
+    "6.14 编写顺序无关与确定性的性质测试（`test/evaluator-clauses.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429431
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545234
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273090298
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273513871
+      }
+    ],
+    "7.1 实现 `src/logic/economy.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429483
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545292
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227048364
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227655626
+      }
+    ],
+    "7.2 编写 Ecto 流失的性质测试（`test/economy.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429535
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545347
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228763450
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229389722
+      }
+    ],
+    "7.3 编写投掷速度上限的性质测试（`test/economy.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429587
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545414
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229752410
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230505400
+      }
+    ],
+    "7.4 编写 Ecto_Meter 显示值单元测试（`test/economy.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429644
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545478
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796271940987
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273076931
+      }
+    ],
+    "7.5 实现 `src/logic/jars.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429707
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545548
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227048445
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227655735
+      }
+    ],
+    "7.6 编写标本罐的性质测试（`test/jars.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429768
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545607
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228763714
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229389817
+      }
+    ],
+    "8.1 实现 `src/logic/jobs.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429828
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545667
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796227978477
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228216469
+      }
+    ],
+    "8.2 编写工单板选取的性质测试（`test/jobs.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429879
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545731
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228763771
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229389897
+      }
+    ],
+    "9.1 实现会话状态、计时器与阶段副作用": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429929
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545800
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228764080
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229390056
+      }
+    ],
+    "9.2 实现拉链与皮瓣命令": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225429988
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545858
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229752900
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796230505534
+      }
+    ],
+    "9.3 实现部件命令与 Loose_Part 生成": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430042
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545922
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796271941078
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273077091
+      }
+    ],
+    "9.4 实现 Slash、拉杆与吊装": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430094
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226545976
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273090415
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273513991
+      }
+    ],
+    "9.5 编写拉链驱动缝合与重开的性质测试（`test/session-flow.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430156
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546037
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273532449
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274048027
+      }
+    ],
+    "9.6 编写锁定阶段忽略操作的性质测试（`test/session-flow.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430208
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546095
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274463741
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279142836
+      }
+    ],
+    "9.7 编写接诊初始化的性质测试（`test/session-flow.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430268
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546157
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279150918
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279394721
+      }
+    ],
+    "9.8 编写金币累加不变量的性质测试（`test/session-flow.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430323
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546221
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279402304
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279733015
+      }
+    ],
+    "9.9 编写拉链未全开时皮瓣全合的性质测试（`test/session-flow.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430386
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546285
+      },
+      {
+        "executionId": "f3414a8b-6ab5-49e9-8052-6c52f2360425",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796282133745
+      },
+      {
+        "executionId": "f3414a8b-6ab5-49e9-8052-6c52f2360425",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796282492163
+      }
+    ],
+    "9.10 编写会话流程单元测试（`test/session-flow.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430447
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546348
+      }
+    ],
+    "9.11 编写拉杆不影响现有部件的性质测试（`test/session-parts.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430500
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546418
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273532555
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274048103
+      }
+    ],
+    "9.12 编写 Slash 命中判定的性质测试（`test/session-parts.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430559
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546480
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274464064
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279142958
+      }
+    ],
+    "9.13 编写切开生成且幂等的性质测试（`test/session-parts.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430659
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546546
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279151013
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279395300
+      }
+    ],
+    "9.14 编写实例身份不变的性质测试（`test/session-parts.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430713
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546610
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279402792
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279744892
+      },
+      {
+        "executionId": "f3414a8b-6ab5-49e9-8052-6c52f2360425",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796281353937
+      },
+      {
+        "executionId": "f3414a8b-6ab5-49e9-8052-6c52f2360425",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796282127867
+      }
+    ],
+    "9.15 编写部件命令单元测试（`test/session-parts.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430766
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546724
+      },
+      {
+        "executionId": "f3414a8b-6ab5-49e9-8052-6c52f2360425",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796282133824
+      }
+    ],
+    "9.16 编写纯度扫描测试（`test/purity.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430819
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546782
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274073153
+      },
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274441595
+      }
+    ],
+    "10. Checkpoint - 逻辑层完成": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430862
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546845
+      }
+    ],
+    "11.1 编写 `data/jobs.json`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430917
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546908
+      }
+    ],
+    "11.2 编写 Job_Catalog 校验测试（`test/jobs.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225430974
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226546965
+      }
+    ],
+    "11.3 编写 `data/reviews.json` 与 `data/part-names.json`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431030
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547050
+      }
+    ],
+    "11.4 编写数据与配置单元测试（`test/data.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431083
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547121
+      }
+    ],
+    "12.1 实现 `src/ui/loader.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431139
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547187
+      }
+    ],
+    "12.2 编写加载器单元测试（`test/loader.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431188
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547247
+      }
+    ],
+    "12.3 实现 `src/ui/stage.js`、`index.html` 与基础 `style.css`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431240
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547315
+      }
+    ],
+    "12.4 编写舞台等比适配的性质测试（`test/stage.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431291
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547382
+      }
+    ],
+    "12.5 实现 `src/main.js` 启动流程与加载错误卡片": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431338
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547448
+      }
+    ],
+    "13.1 实现 `src/ui/scene-svg.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431394
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547521
+      }
+    ],
+    "13.2 实现 `src/ui/patient-view.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431443
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547586
+      }
+    ],
+    "13.3 实现 `src/ui/parts-view.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431492
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547647
+      }
+    ],
+    "13.4 实现 `src/ui/panels.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431536
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547714
+      }
+    ],
+    "13.5 在 `main.js` 中接入场景与视图同步": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431603
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547776
+      }
+    ],
+    "14.1 实现 `src/ui/input.js` 的手形工具与工具切换": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431654
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547846
+      }
+    ],
+    "14.2 实现手术刀 Slash": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431709
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547909
+      }
+    ],
+    "14.3 实现拉链拖动与皮瓣点击": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431765
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226547968
+      }
+    ],
+    "14.4 接入面板按钮操作": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431814
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548067
+      }
+    ],
+    "15.1 实现 Job_Board 与接诊到达": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431868
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548128
+      }
+    ],
+    "15.2 实现阶段提示与短提示": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431918
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548191
+      }
+    ],
+    "15.3 实现通电效果与 Evaluation_Screen": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225431967
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548252
+      }
+    ],
+    "15.4 实现消散效果与失败卡片": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432018
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548317
+      }
+    ],
+    "16.1 实现 `src/ui/audio.js`": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432076
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548391
+      }
+    ],
+    "16.2 编写音效单元测试（`test/audio.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432127
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548481
+      }
+    ],
+    "16.3 接入音效": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432177
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548546
+      }
+    ],
+    "17. Checkpoint - 基本循环可玩": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432231
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548605
+      }
+    ],
+    "18.1 实现性别切换": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432281
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548673
+      }
+    ],
+    "18.2 编写性别切换单元测试（`test/gender.test.mjs`）": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432337
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548738
+      }
+    ],
+    "19.1 接入体型形变": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432396
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548807
+      }
+    ],
+    "20.1 实现吊尸摆动": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432454
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548875
+      }
+    ],
+    "20.2 实现扩展音效": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432515
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226548936
+      }
+    ],
+    "21. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "77071c99-b027-42aa-872b-6f3206ec85f9",
+        "chatSessionId": "sess_9111e101-f23d-4291-a03b-bd2546140292",
+        "timestamp": 1796225432571
+      },
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796226549009
+      }
+    ],
+    "2. 几何、坐标变换与部件表": [
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796228527194
+      }
+    ],
+    "8. 工单选取与目录校验函数": [
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229389970
+      }
+    ],
+    "1. 搭建目录、配置与随机数基础": [
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229744771
+      }
+    ],
+    "3. 拉链与阶段状态机": [
+      {
+        "executionId": "13667957-0dee-41a9-9995-5895d22e297f",
+        "chatSessionId": "sess_4aea3250-03b1-458f-9d35-c39c29bdf537",
+        "timestamp": 1796229744923
+      }
+    ],
+    "7. 金币、Ecto 与标本罐": [
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796273077017
+      }
+    ],
+    "5. 轻量物理与 Loose_Part 上限": [
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274047776
+      }
+    ],
+    "6. 英文文案与评价器": [
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796274047903
+      }
+    ],
+    "4. 备用尸体分配与超自然属性": [
+      {
+        "executionId": "272f1fe0-d593-4d29-87de-297478d80071",
+        "chatSessionId": "sess_50431ea3-4274-49d4-9914-54f865c9a4f9",
+        "timestamp": 1796279142747
+      }
+    ]
+  }
+}
