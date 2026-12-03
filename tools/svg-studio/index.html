@@ -15,12 +15,17 @@
         <p>树状图层组 · 8 向 Gizmo · 组/单部件 TPS 锚点与 M×N 晶格网 · 全量 Undo/Redo · 烘焙写回源文件</p>
       </div>
     </div>
+    <div class="seg preset-tabs" id="preset-tabs" role="tablist" aria-label="Layer">
+      <button data-preset="muscle" role="tab" title="肌肉 (23 肌群)">肌肉</button>
+      <button data-preset="skeleton" role="tab" title="骨骼 (18 骨)">骨骼</button>
+      <button data-preset="organs" role="tab" title="脏腑 (12 脏腑)">脏腑</button>
+    </div>
+    <select id="preset-select" hidden aria-hidden="true">
+      <option value="skeleton">skeleton</option>
+      <option value="organs">organs</option>
+      <option value="muscle">muscle</option>
+    </select>
     <div class="top-bar">
-      <select id="preset-select" class="select-pill" title="切换业务插件预设">
-        <option value="skeleton">插件：骨骼 (18 骨)</option>
-        <option value="organs">插件：脏腑 (12 脏腑)</option>
-        <option value="muscle">插件：肌肉 (23 肌群)</option>
-      </select>
       <div class="seg" id="gender-seg">
         <button data-gender="male" class="is-active">男体</button>
         <button data-gender="female">女体</button>

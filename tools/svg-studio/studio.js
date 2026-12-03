@@ -1638,11 +1638,25 @@ document.getElementById('btn-load-version').addEventListener('click', async () =
   }
 });
 
+function syncPresetTabs() {
+  for (const b of document.querySelectorAll('#preset-tabs button')) {
+    const on = b.dataset.preset === els.presetSelect.value;
+    b.classList.toggle('is-active', on);
+    b.setAttribute('aria-selected', String(on));
+  }
+}
+document.getElementById('preset-tabs').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-preset]');
+  if (!b || b.dataset.preset === els.presetSelect.value) return;
+  els.presetSelect.value = b.dataset.preset;
+  els.presetSelect.dispatchEvent(new Event('change'));
+});
 async function loadPreset(presetId) {
   const plugin = PLUGINS[presetId] || PLUGINS.skeleton;
   activePlugin = plugin;
   store.presetId = plugin.id;
   els.presetSelect.value = plugin.id;
+  syncPresetTabs();
   els.badgeEl.textContent = plugin.badge;
   history.clear();
   store.clearSelection();
