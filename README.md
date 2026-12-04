@@ -11,6 +11,7 @@ Kiroween 2026 · Category: **Frankenstein**
 | [Home](https://thehuanlwd.github.io/body-atlas/) | Entry page |
 | [SVG Studio](https://thehuanlwd.github.io/body-atlas/tools/svg-studio/) | Layer tree, 8-way gizmo, TPS anchors and M×N lattice warping for skeleton, organs and muscles. Read-only on the hosted site; run it locally to save. English / Chinese, picked from your browser language. |
 | [Body Shape demo](https://thehuanlwd.github.io/body-atlas/apps/demo/index.html) | The web SDK in action: toggle layers on demand, reshape the body in real time (height, weight, shoulders, hips, leg length, muscle tone). |
+| [Ghoul Hospital](https://thehuanlwd.github.io/body-atlas/apps/ghoul-hospital/index.html) | A small organ-swap game on the same SDK: take a job, unzip the patient, swap parts, sew them shut and throw the switch. Early prototype, best on desktop with a mouse. |
 
 ## Why "Frankenstein"
 
