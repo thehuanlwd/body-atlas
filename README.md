@@ -1,60 +1,72 @@
 # Body Atlas
 
-**An open-source layered 2D SVG human body: skin, muscle, skeleton, organs and circulation, down to every single bone, muscle and organ. Plus an AI-assisted workflow that lets anyone produce more parts.**
+**An open-source layered 2D SVG human body: skin, muscle, skeleton, organs and circulation, down to every single bone, muscle and organ. Plus a workflow that lets anyone, with the help of an AI agent, produce more parts.**
 
 Kiroween 2026 · Category: **Frankenstein**
 
-分层 SVG 人体图鉴：皮肤、肌肉、骨骼、内脏、循环系统五层动态切换。配套一套 "AI 生图 → 色块切割标记 → 矢量化 → 校准烘焙 → 构建" 的工作流，让任何人都能用 agent 快速生成单个骨骼、器官、血管。适用于游戏、健身、医学教育。
+## Live demo
+
+| | |
+| --- | --- |
+| [Home](https://thehuanlwd.github.io/body-atlas/) | Entry page |
+| [SVG Studio](https://thehuanlwd.github.io/body-atlas/tools/svg-studio/) | Layer tree, 8-way gizmo, TPS anchors and M×N lattice warping for skeleton, organs and muscles. Read-only on the hosted site; run it locally to save. English / Chinese, picked from your browser language. |
+| [Body Shape demo](https://thehuanlwd.github.io/body-atlas/apps/demo/index.html) | The web SDK in action: toggle layers on demand, reshape the body in real time (height, weight, shoulders, hips, leg length, muscle tone). |
 
 ## Why "Frankenstein"
 
-本项目把几类互不相干的东西缝在一起：
+The project stitches together parts that were never meant to go together:
 
-- 生图模型（用颜色标记掩膜辅助切割）
-- 位图到 SVG 的矢量化与几何清洗（Shapely、贝塞尔拟合）
-- 开源肌肉拓扑 + TPS（薄板样条）形变映射到自有人体轮廓
-- 零依赖 Node.js 构建流水线与按需加载的 Web SDK
-- Kiro 的 specs / steering / hooks 驱动整个开发过程
+- An image-generation model whose colour-coded masks drive part cutting
+- Bitmap-to-SVG vectorization and geometry clean-up (contour tracing, Bézier fitting)
+- An open-source muscle topology, warped with thin-plate splines (TPS) onto our own body outline
+- A zero-dependency Node.js build pipeline and an on-demand web SDK with real-time blend-shape morphing
+- Kiro specs, steering and hooks driving the whole development process
 
-## 目录结构
+## What is in the box
+
+- **Assets.** Male and female bodies, each with 17 skin regions, 23 muscle groups, 18 bones, 12 organs and 6 facial openings (14 organ SVGs in total, some are gender-specific), all in one `viewBox="0 0 560 920"`. Organs are independent closed SVGs ordered by a z-order table.
+- **Web SDK** (`packages/body-atlas-core`). Loads only the layers you ask for, emits hover/select events, accepts external state (colors, pulses) from a game, and morphs the body with six parameters. Types in `types.d.ts`.
+- **Build pipeline** (`pipeline/`). Bakes the TPS-warped muscles, compiles organ transforms, splits assets per gender and layer, and validates the result against a contract.
+- **SVG Studio** (`tools/svg-studio`). The visual editor used to align and warp parts, with automatic version snapshots and rollback.
+- **AI asset workflow** (`scripts/lib`). Upload a colour-coded mask, get closed SVG paths normalised to the standard viewBox, preview them on the body, version them and rebuild. See `docs/svg-asset-workflow.md`. The image-generation step itself is done by your own agent or image model; this repo does not call any image API.
+- **Ghoul Hospital** (`apps/ghoul-hospital`). An experimental organ-swap game built on the assets. Early prototype.
+
+## Repository layout
 
 ```
 body-atlas/
 ├── .kiro/                       # Kiro: specs / steering / hooks
-├── assets-src/                  # 唯一事实来源（SVG + 几何 + 对齐参数）
+├── assets-src/                  # Single source of truth (SVG + geometry + alignment params)
 │   ├── shared/defs.svg
-│   ├── body/{male,female}.json  # 外轮廓 outerD、线稿、三焦分区
-│   ├── layers/
-│   │   ├── skin/                # 17 皮肤分区（男女独立）
-│   │   ├── flesh/               # 23 组肌肉
-│   │   ├── skeleton/            # 18 骨骼（男女独立）
-│   │   ├── organs/              # 14 个独立 SVG 脏腑 + meta.json（含 z-order）
-│   │   └── orifices/            # 6 七窍
-│   ├── morph/                   # 体型形变目标
-│   └── align/                   # 编辑器导出的对齐参数与自动版本备份
-├── pipeline/                    # 零依赖 Node.js 构建工作流
-│   ├── build-assets.mjs         # TPS 肌肉烘焙 + 脏腑变换编译 + 按层分包
+│   ├── body/{male,female}.json  # Outline, line art, three-region zoning
+│   ├── layers/{skin,flesh,skeleton,organs,orifices}/
+│   ├── morph/                   # Body-shape morph targets
+│   └── align/                   # Editor-exported alignment params and version backups
+├── pipeline/                    # Zero-dependency Node.js build
+│   ├── build-assets.mjs
 │   ├── build-morph-targets.mjs
-│   └── validate-assets.mjs      # 契约校验
+│   └── validate-assets.mjs
 ├── packages/
-│   ├── body-atlas-assets/       # 构建产物（manifest + 按性别/图层的 JSON）
-│   └── body-atlas-core/         # Web SDK（含 types.d.ts）
-├── tools/                       # 可视化编辑器：svg-studio、muscle/organ/skeleton 对齐工具
-├── apps/                        # 演示应用
-├── scripts/dev-server.mjs       # 本地开发服务（含 /api/save-align 与版本回溯）
-└── docs/                        # 工作流与集成文档
+│   ├── body-atlas-assets/       # Build output (do not edit by hand)
+│   └── body-atlas-core/         # Web SDK
+├── tools/                       # svg-studio, shared helpers, per-layer align tools
+├── apps/                        # demo (SDK + body shape), ghoul-hospital (game)
+├── scripts/dev-server.mjs       # Local server with /api/save-align and version rollback
+└── docs/                        # Workflow and integration docs
 ```
 
-## 快速开始
+## Quick start
 
-只需 Node.js `>= 18`，零 npm 依赖，无需 `npm install`。
+Node.js `>= 18`, no `npm install` needed.
 
 ```sh
-npm run build          # 构建并校验资产 → packages/body-atlas-assets/
-node scripts/dev-server.mjs
+npm run build                 # build and validate assets into packages/body-atlas-assets/
+node scripts/dev-server.mjs   # http://127.0.0.1:5173 (editor saves, versions and jobs work here)
 ```
 
-按需加载（例如只取轮廓 + 皮肤 + 骨骼，单性别约 160 KB）：
+Then open `http://127.0.0.1:5173/tools/svg-studio/` or `http://127.0.0.1:5173/apps/demo/index.html`.
+
+Load only what you need, for example outline + skin + skeleton (about 160 KB for one gender):
 
 ```js
 const manifest = await fetch('/assets/manifest.json').then(r => r.json());
@@ -66,19 +78,28 @@ const [base, skin, skeleton] = await Promise.all([
 ]);
 ```
 
-## 路线图：在线 AI 资产工作流
+Tests:
 
-把整套工作流做成在线网站：输入部位名，agent 生成参考图与颜色标记掩膜，自动切割、矢量化，进入版本库，并在人体上实时预览。后续支持写实 / 极简风格、SDK 与 API、可选数据接入。详见 `.kiro/specs/ai-asset-workflow/`。
+```sh
+node --test tools/svg-studio/*.test.mjs   # editor logic
+npm run test:ghoul                        # game logic
+```
 
-## 使用 Kiro 开发
+## Roadmap: online AI asset workflow
 
-- `.kiro/steering/`：产品定位、目录与 ID 约定、技术约束
-- `.kiro/specs/`：需求、设计、任务拆解
-- `.kiro/hooks/`：保存资产源文件时自动构建并校验
+Turn the workflow into a website: type a part name, an agent produces a reference image and a colour-coded mask, the site cuts and vectorizes it, stores it in the version library and previews it on the body. Later: realistic and minimal styles, SDK and API, optional data integration. See `.kiro/specs/ai-asset-workflow/`.
+
+## Built with Kiro
+
+- `.kiro/steering/`: product positioning, directory and ID conventions, technical constraints.
+- `.kiro/specs/`: requirements, design and task breakdown for the AI asset workflow and for the Ghoul Hospital game.
+- `.kiro/hooks/`: saving a source asset under `assets-src/` rebuilds and validates the whole package.
+
+A write-up of how each part was used is in [`docs/devpost-kiro-usage.md`](docs/devpost-kiro-usage.md).
 
 ## Third-party
 
-肌肉层的初始 SVG 版本来自 [suryamolly/muscle_mapper](https://github.com/suryamolly/muscle_mapper)（MIT），在本项目中经过 TPS 映射、轮廓裁切与二次调整。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+The initial muscle-layer SVGs come from [suryamolly/muscle_mapper](https://github.com/suryamolly/muscle_mapper) (MIT). In this project they are TPS-mapped to our outline, clipped and hand-adjusted. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 

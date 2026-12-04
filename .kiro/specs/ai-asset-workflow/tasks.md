@@ -30,6 +30,6 @@
   - _Requirements: 4.1, 4.2, 3.2, 3.3_
 
 - [ ] 6. 部署与提交材料
-  - [ ] 6.1 部署公开 URL
+  - [x] 6.1 部署公开 URL（GitHub Pages: https://thehuanlwd.github.io/body-atlas/，Studio 为只读演示）
   - [ ] 6.2 录制不超过 3 分钟的演示视频并发布到 YouTube
   - [ ] 6.3 填写 Devpost 的 Kiro 使用说明
