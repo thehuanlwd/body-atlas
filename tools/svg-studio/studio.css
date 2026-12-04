@@ -34,10 +34,11 @@ header {
 .brand h1 { font-size: 14px; font-weight: 600; }
 .brand p { font-size: 11px; color: #686056; }
 
-.top-bar { justify-self: end; }
+.top-bar { justify-self: end; justify-content: flex-end; gap: 5px; }
+.btn-xs { white-space: nowrap; }
 .preset-tabs { justify-self: center; }
 .preset-tabs button { padding: 6px 22px; font-size: 13px; font-weight: 600; }
-.top-bar { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.top-bar { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 
 .select-pill {
   padding: 5px 9px;

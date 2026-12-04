@@ -12,7 +12,7 @@ if (await detectReadOnly()) {
   const bar = document.createElement('div');
   bar.id = 'readonly-banner';
   bar.textContent = 'Read-only demo: saving and AI generation need the local server. Run "node scripts/dev-server.mjs" and open this page from localhost.';
-  bar.style.cssText = 'position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9999;max-width:90vw;padding:8px 14px;border-radius:8px;background:#1f2937;color:#fde68a;font:13px/1.4 system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer';
+  bar.style.cssText = 'position:fixed;right:12px;bottom:12px;z-index:9999;max-width:300px;padding:8px 14px;border-radius:8px;background:#1f2937;color:#fde68a;font:13px/1.4 system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer';
   bar.title = 'Click to dismiss';
   bar.addEventListener('click', () => bar.remove());
   document.body.append(bar);
