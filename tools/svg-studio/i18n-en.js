@@ -17,6 +17,8 @@ export const EN = {
   '肌肉 (23 肌群)': 'Muscle (23 groups)', '骨骼 (18 骨)': 'Skeleton (18 bones)', '脏腑 (12 脏腑)': 'Organs (12 organs)',
   '肉': 'Mu', '骨': 'Sk', '脏': 'Or',
   '中文': '中文',
+  '体型预览': 'Body Shape',
+  '打开体型演示：身高、胖瘦、肩宽、胯宽、腿长、肌量': 'Open the body-shape demo: height, weight, shoulders, hips, legs, muscle tone',
   '男体': 'Male', '女体': 'Female',
   '撤销 (Ctrl+Z)': 'Undo (Ctrl+Z)', '重做 (Ctrl+Y)': 'Redo (Ctrl+Y)',
   '重置视角': 'Reset view', '导出 JSON': 'Export JSON', '覆盖当前并构建': 'Apply & build',
